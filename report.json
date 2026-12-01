@@ -1,71 +1,71 @@
 {
-  "generatedAt": "2026-11-27T22:27:13.044Z",
+  "generatedAt": "2026-12-01T03:24:24.980Z",
   "disclaimer": "These are momentum SIGNAL RANKINGS based on historical patterns, not predictions of future performance. For educational purposes only. Not financial advice.",
   "universeSize": 367,
   "afterPreFilter": 108,
   "sectors": [
     {
-      "etf": "XLK",
-      "name": "Information Technology",
-      "dp": 2.7986
-    },
-    {
-      "etf": "XLY",
-      "name": "Consumer Discretionary",
-      "dp": 2.1108
-    },
-    {
       "etf": "XLC",
       "name": "Communication Services",
-      "dp": 1.9928
+      "dp": 1.6561
     },
     {
-      "etf": "XLB",
-      "name": "Materials",
-      "dp": 1.8356
-    },
-    {
-      "etf": "XLI",
-      "name": "Industrials",
-      "dp": 1.6017
+      "etf": "XLK",
+      "name": "Information Technology",
+      "dp": 1.0615
     },
     {
       "etf": "XLE",
       "name": "Energy",
-      "dp": 1.2644
+      "dp": 0.8918
     },
     {
-      "etf": "XLF",
-      "name": "Financials",
-      "dp": 1.1502
+      "etf": "XLI",
+      "name": "Industrials",
+      "dp": 0.8396
     },
     {
-      "etf": "XLRE",
-      "name": "Real Estate",
-      "dp": 0.6384
-    },
-    {
-      "etf": "XLP",
-      "name": "Consumer Staples",
-      "dp": 0.4117
-    },
-    {
-      "etf": "XLV",
-      "name": "Health Care",
-      "dp": 0.2831
+      "etf": "XLY",
+      "name": "Consumer Discretionary",
+      "dp": 0.2667
     },
     {
       "etf": "XLU",
       "name": "Utilities",
-      "dp": 0.2752
+      "dp": -0.3887
+    },
+    {
+      "etf": "XLV",
+      "name": "Health Care",
+      "dp": -0.4886
+    },
+    {
+      "etf": "XLF",
+      "name": "Financials",
+      "dp": -0.5073
+    },
+    {
+      "etf": "XLB",
+      "name": "Materials",
+      "dp": -0.5944
+    },
+    {
+      "etf": "XLRE",
+      "name": "Real Estate",
+      "dp": -1.0195
+    },
+    {
+      "etf": "XLP",
+      "name": "Consumer Staples",
+      "dp": -1.5861
     }
   ],
   "topSignals": [
     {
       "sym": "MU",
       "name": "Micron Technology, Inc.",
-      "dp": 7.6008,
-      "c": 646.95,
+      "dp": 6.7254,
+      "c": 690.46,
       "etf": "XLK",
       "sectorName": "Information Technology",
       "score": 89,
@@ -83,7 +83,7 @@
         "momentum": {
           "score": 29,
           "max": 39,
-          "detail": "+7.60%"
+          "detail": "+6.73%"
         },
         "analyst": {
           "score": 4,
@@ -96,90 +96,16 @@
           "detail": "No data"
         }
       },
-      "marketCap": 770161.7636110001
-    },
-    {
-      "sym": "INTC",
-      "name": "Intel Corp",
-      "dp": 5.3791,
-      "c": 57.4,
-      "etf": "XLK",
-      "sectorName": "Information Technology",
-      "score": 87,
-      "signals": {
-        "beatMag": {
-          "score": 39,
-          "max": 39,
-          "detail": "67.5%"
-        },
-        "beatStreak": {
-          "score": 17,
-          "max": 17,
-          "detail": "4Q"
-        },
-        "momentum": {
-          "score": 29,
-          "max": 39,
-          "detail": "+5.38%"
-        },
-        "analyst": {
-          "score": 2,
-          "max": 5,
-          "detail": "Hold"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 289508.0564879999
-    },
-    {
-      "sym": "NEM",
-      "name": "Newmont Corporation",
-      "dp": 5.3529,
-      "c": 106.87,
-      "etf": "XLB",
-      "sectorName": "Materials",
-      "score": 82,
-      "signals": {
-        "beatMag": {
-          "score": 19,
-          "max": 19,
-          "detail": "16.8%"
-        },
-        "beatStreak": {
-          "score": 12,
-          "max": 12,
-          "detail": "4Q"
-        },
-        "momentum": {
-          "score": 33,
-          "max": 44,
-          "detail": "+5.35%"
-        },
-        "analyst": {
-          "score": 18,
-          "max": 25,
-          "detail": "Buy"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 105415.76452899998
+      "marketCap": 884433.9315363294
     },
     {
       "sym": "WDC",
       "name": "Western Digital Corp",
-      "dp": 7.216,
-      "c": 292.11,
+      "dp": 10.1058,
+      "c": 321.63,
       "etf": "XLK",
       "sectorName": "Information Technology",
-      "score": 78,
+      "score": 88,
       "signals": {
         "beatMag": {
           "score": 28,
@@ -192,9 +118,9 @@
           "detail": "4Q"
         },
         "momentum": {
-          "score": 29,
+          "score": 39,
           "max": 39,
-          "detail": "+7.22%"
+          "detail": "+10.11%"
         },
         "analyst": {
           "score": 4,
@@ -210,10 +136,47 @@
       "marketCap": 137043.49
     },
     {
+      "sym": "STX",
+      "name": "Seagate Technology Holdings PLC",
+      "dp": 10.5816,
+      "c": 563.59,
+      "etf": "XLK",
+      "sectorName": "Information Technology",
+      "score": 78,
+      "signals": {
+        "beatMag": {
+          "score": 18,
+          "max": 39,
+          "detail": "9.7%"
+        },
+        "beatStreak": {
+          "score": 17,
+          "max": 17,
+          "detail": "4Q"
+        },
+        "momentum": {
+          "score": 39,
+          "max": 39,
+          "detail": "+10.58%"
+        },
+        "analyst": {
+          "score": 4,
+          "max": 5,
+          "detail": "Buy"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 129378.34773142522
+    },
+    {
       "sym": "HPE",
       "name": "Hewlett Packard Enterprise Company",
-      "dp": 4.7526,
-      "c": 42.76,
+      "dp": 4.42,
+      "c": 44.65,
       "etf": "XLK",
       "sectorName": "Information Technology",
       "score": 78,
@@ -231,7 +194,7 @@
         "momentum": {
           "score": 18,
           "max": 39,
-          "detail": "+4.75%"
+          "detail": "+4.42%"
         },
         "analyst": {
           "score": 4,
@@ -244,72 +207,72 @@
           "detail": "No data"
         }
       },
-      "marketCap": 53719.11959799999
+      "marketCap": 58759.397693361796
     },
     {
-      "sym": "IP",
-      "name": "International Paper Co",
-      "dp": 6.889,
-      "c": 34.29,
-      "etf": "XLB",
-      "sectorName": "Materials",
-      "score": 73,
+      "sym": "INTC",
+      "name": "Intel Corp",
+      "dp": 3.1359,
+      "c": 59.2,
+      "etf": "XLK",
+      "sectorName": "Information Technology",
+      "score": 76,
       "signals": {
         "beatMag": {
-          "score": 14,
-          "max": 19,
-          "detail": "14.7%"
+          "score": 39,
+          "max": 39,
+          "detail": "67.5%"
         },
         "beatStreak": {
-          "score": 8,
-          "max": 12,
-          "detail": "3Q"
-        },
-        "momentum": {
-          "score": 33,
-          "max": 44,
-          "detail": "+6.89%"
-        },
-        "analyst": {
-          "score": 18,
-          "max": 25,
-          "detail": "Buy"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 16989.650423
-    },
-    {
-      "sym": "FCX",
-      "name": "Freeport-McMoRan Inc",
-      "dp": 4.5726,
-      "c": 50.77,
-      "etf": "XLB",
-      "sectorName": "Materials",
-      "score": 69,
-      "signals": {
-        "beatMag": {
-          "score": 19,
-          "max": 19,
-          "detail": "29.3%"
-        },
-        "beatStreak": {
-          "score": 12,
-          "max": 12,
+          "score": 17,
+          "max": 17,
           "detail": "4Q"
         },
         "momentum": {
-          "score": 20,
-          "max": 44,
-          "detail": "+4.57%"
+          "score": 18,
+          "max": 39,
+          "detail": "+3.14%"
         },
         "analyst": {
+          "score": 2,
+          "max": 5,
+          "detail": "Hold"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 314648.0083643206
+    },
+    {
+      "sym": "HAS",
+      "name": "Hasbro, Inc.",
+      "dp": 2.7225,
+      "c": 112.06,
+      "etf": "XLY",
+      "sectorName": "Consumer Discretionary",
+      "score": 74,
+      "signals": {
+        "beatMag": {
+          "score": 28,
+          "max": 28,
+          "detail": "37.7%"
+        },
+        "beatStreak": {
+          "score": 17,
+          "max": 17,
+          "detail": "4Q"
+        },
+        "momentum": {
           "score": 18,
-          "max": 25,
+          "max": 39,
+          "detail": "+2.72%"
+        },
+        "analyst": {
+          "score": 11,
+          "max": 16,
           "detail": "Buy"
         },
         "target": {
@@ -318,13 +281,87 @@
           "detail": "No data"
         }
       },
-      "marketCap": 69666.143412
+      "marketCap": 15673.001825025027
     },
     {
-      "sym": "STX",
-      "name": "Seagate Technology Holdings PLC",
-      "dp": 7.9034,
-      "c": 509.66,
+      "sym": "TPR",
+      "name": "Tapestry, Inc.",
+      "dp": 1.7419,
+      "c": 130.25,
+      "etf": "XLY",
+      "sectorName": "Consumer Discretionary",
+      "score": 74,
+      "signals": {
+        "beatMag": {
+          "score": 28,
+          "max": 28,
+          "detail": "15.7%"
+        },
+        "beatStreak": {
+          "score": 17,
+          "max": 17,
+          "detail": "4Q"
+        },
+        "momentum": {
+          "score": 18,
+          "max": 39,
+          "detail": "+1.74%"
+        },
+        "analyst": {
+          "score": 11,
+          "max": 16,
+          "detail": "Buy"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 25596.274295926414
+    },
+    {
+      "sym": "CCL",
+      "name": "Carnival Corporation Ltd",
+      "dp": 1.7407,
+      "c": 28.64,
+      "etf": "XLY",
+      "sectorName": "Consumer Discretionary",
+      "score": 74,
+      "signals": {
+        "beatMag": {
+          "score": 28,
+          "max": 28,
+          "detail": "16.6%"
+        },
+        "beatStreak": {
+          "score": 17,
+          "max": 17,
+          "detail": "4Q"
+        },
+        "momentum": {
+          "score": 18,
+          "max": 39,
+          "detail": "+1.74%"
+        },
+        "analyst": {
+          "score": 11,
+          "max": 16,
+          "detail": "Buy"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 38509.63295470835
+    },
+    {
+      "sym": "APH",
+      "name": "Amphenol Corp",
+      "dp": 5.5097,
+      "c": 79.28,
       "etf": "XLK",
       "sectorName": "Information Technology",
       "score": 68,
@@ -332,7 +369,7 @@
         "beatMag": {
           "score": 18,
           "max": 39,
-          "detail": "9.7%"
+          "detail": "9.1%"
         },
         "beatStreak": {
           "score": 17,
@@ -342,7 +379,7 @@
         "momentum": {
           "score": 29,
           "max": 39,
-          "detail": "+7.90%"
+          "detail": "+5.51%"
         },
         "analyst": {
           "score": 4,
@@ -355,50 +392,13 @@
           "detail": "No data"
         }
       },
-      "marketCap": 108428.596689
-    },
-    {
-      "sym": "ANET",
-      "name": "Arista Networks, Inc.",
-      "dp": 6.5492,
-      "c": 174.73,
-      "etf": "XLK",
-      "sectorName": "Information Technology",
-      "score": 68,
-      "signals": {
-        "beatMag": {
-          "score": 18,
-          "max": 39,
-          "detail": "8.6%"
-        },
-        "beatStreak": {
-          "score": 17,
-          "max": 17,
-          "detail": "4Q"
-        },
-        "momentum": {
-          "score": 29,
-          "max": 39,
-          "detail": "+6.55%"
-        },
-        "analyst": {
-          "score": 4,
-          "max": 5,
-          "detail": "Buy"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 207185.357292
+      "marketCap": 195763.02876108594
     },
     {
       "sym": "ORCL",
       "name": "Oracle Corporation",
-      "dp": 3.1286,
-      "c": 107.13,
+      "dp": 3.0897,
+      "c": 110.44,
       "etf": "XLK",
       "sectorName": "Information Technology",
       "score": 67,
@@ -416,7 +416,7 @@
         "momentum": {
           "score": 18,
           "max": 39,
-          "detail": "+3.13%"
+          "detail": "+3.09%"
         },
         "analyst": {
           "score": 4,
@@ -429,14 +429,14 @@
           "detail": "No data"
         }
       },
-      "marketCap": 314105.696099
+      "marketCap": 343461.0572884074
     }
   ],
   "summary": {
     "highestScore": 89,
     "highestScoreSymbol": "MU",
-    "avgTop10": 76,
-    "leadingSector": "Information Technology",
-    "laggingSector": "Utilities"
+    "avgTop10": 77,
+    "leadingSector": "Communication Services",
+    "laggingSector": "Consumer Staples"
   }
 }
