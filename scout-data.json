@@ -1,48 +1,11 @@
 {
-  "generatedAt": "2026-12-01T03:24:25.221Z",
+  "generatedAt": "2026-12-01T04:22:20.836Z",
   "sectors": {
     "XLK": {
       "name": "Information Technology",
       "scanned": 39,
       "afterFilter": 26,
       "top": [
-        {
-          "sym": "MU",
-          "name": "Micron Technology, Inc.",
-          "dp": 6.7254,
-          "c": 690.46,
-          "etf": "XLK",
-          "sectorName": "Information Technology",
-          "marketCap": 884433.9315363294,
-          "score": 89,
-          "signals": {
-            "beatMag": {
-              "score": 39,
-              "max": 39,
-              "detail": "16.2%"
-            },
-            "beatStreak": {
-              "score": 17,
-              "max": 17,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 29,
-              "max": 39,
-              "detail": "+6.73%"
-            },
-            "analyst": {
-              "score": 4,
-              "max": 5,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
         {
           "sym": "WDC",
           "name": "Western Digital Corp",
@@ -67,43 +30,6 @@
               "score": 39,
               "max": 39,
               "detail": "+10.11%"
-            },
-            "analyst": {
-              "score": 4,
-              "max": 5,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "HPE",
-          "name": "Hewlett Packard Enterprise Company",
-          "dp": 4.42,
-          "c": 44.65,
-          "etf": "XLK",
-          "sectorName": "Information Technology",
-          "marketCap": 58759.397693361796,
-          "score": 78,
-          "signals": {
-            "beatMag": {
-              "score": 39,
-              "max": 39,
-              "detail": "20.9%"
-            },
-            "beatStreak": {
-              "score": 17,
-              "max": 17,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 18,
-              "max": 39,
-              "detail": "+4.42%"
             },
             "analyst": {
               "score": 4,
@@ -155,6 +81,43 @@
           }
         },
         {
+          "sym": "HPE",
+          "name": "Hewlett Packard Enterprise Company",
+          "dp": 4.42,
+          "c": 44.65,
+          "etf": "XLK",
+          "sectorName": "Information Technology",
+          "marketCap": 58759.397693361796,
+          "score": 78,
+          "signals": {
+            "beatMag": {
+              "score": 39,
+              "max": 39,
+              "detail": "20.9%"
+            },
+            "beatStreak": {
+              "score": 17,
+              "max": 17,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 18,
+              "max": 39,
+              "detail": "+4.42%"
+            },
+            "analyst": {
+              "score": 4,
+              "max": 5,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
           "sym": "INTC",
           "name": "Intel Corp",
           "dp": 3.1359,
@@ -183,6 +146,43 @@
               "score": 2,
               "max": 5,
               "detail": "Hold"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "APH",
+          "name": "Amphenol Corp",
+          "dp": 5.5097,
+          "c": 79.28,
+          "etf": "XLK",
+          "sectorName": "Information Technology",
+          "marketCap": 195763.02876108594,
+          "score": 68,
+          "signals": {
+            "beatMag": {
+              "score": 18,
+              "max": 39,
+              "detail": "9.1%"
+            },
+            "beatStreak": {
+              "score": 17,
+              "max": 17,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 29,
+              "max": 39,
+              "detail": "+5.51%"
+            },
+            "analyst": {
+              "score": 4,
+              "max": 5,
+              "detail": "Buy"
             },
             "target": {
               "score": 0,
@@ -409,43 +409,6 @@
       "afterFilter": 23,
       "top": [
         {
-          "sym": "PWR",
-          "name": "Quanta Services Inc",
-          "dp": 2.6955,
-          "c": 596.25,
-          "etf": "XLI",
-          "sectorName": "Industrials",
-          "marketCap": 89841.24051961978,
-          "score": 74,
-          "signals": {
-            "beatMag": {
-              "score": 24,
-              "max": 24,
-              "detail": "19.7%"
-            },
-            "beatStreak": {
-              "score": 18,
-              "max": 18,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 16,
-              "max": 35,
-              "detail": "+2.70%"
-            },
-            "analyst": {
-              "score": 16,
-              "max": 23,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
           "sym": "CAT",
           "name": "Caterpillar Inc",
           "dp": 1.8763,
@@ -520,43 +483,6 @@
           }
         },
         {
-          "sym": "JCI",
-          "name": "Johnson Controls International PLC",
-          "dp": 1.9029,
-          "c": 139.77,
-          "etf": "XLI",
-          "sectorName": "Industrials",
-          "marketCap": 83889.92382247902,
-          "score": 61,
-          "signals": {
-            "beatMag": {
-              "score": 11,
-              "max": 24,
-              "detail": "5.5%"
-            },
-            "beatStreak": {
-              "score": 18,
-              "max": 18,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 16,
-              "max": 35,
-              "detail": "+1.90%"
-            },
-            "analyst": {
-              "score": 16,
-              "max": 23,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
           "sym": "ETN",
           "name": "Eaton Corporation PLC",
           "dp": 1.393,
@@ -580,6 +506,80 @@
               "score": 16,
               "max": 35,
               "detail": "+1.39%"
+            },
+            "analyst": {
+              "score": 16,
+              "max": 23,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "AME",
+          "name": "AMETEK Inc",
+          "dp": 2.4919,
+          "c": 236.09,
+          "etf": "XLI",
+          "sectorName": "Industrials",
+          "marketCap": 54139.68644063924,
+          "score": 56,
+          "signals": {
+            "beatMag": {
+              "score": 6,
+              "max": 24,
+              "detail": "3.1%"
+            },
+            "beatStreak": {
+              "score": 18,
+              "max": 18,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 16,
+              "max": 35,
+              "detail": "+2.49%"
+            },
+            "analyst": {
+              "score": 16,
+              "max": 23,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "URI",
+          "name": "United Rentals, Inc.",
+          "dp": 3.589,
+          "c": 1079.76,
+          "etf": "XLI",
+          "sectorName": "Industrials",
+          "marketCap": 72445.511077,
+          "score": 55,
+          "signals": {
+            "beatMag": {
+              "score": 11,
+              "max": 24,
+              "detail": "5.2%"
+            },
+            "beatStreak": {
+              "score": 12,
+              "max": 18,
+              "detail": "3Q"
+            },
+            "momentum": {
+              "score": 16,
+              "max": 35,
+              "detail": "+3.59%"
             },
             "analyst": {
               "score": 16,
@@ -771,83 +771,8 @@
     "XLC": {
       "name": "Communication Services",
       "scanned": 23,
-      "afterFilter": 2,
-      "top": [
-        {
-          "sym": "FOX",
-          "name": "Fox Corporation",
-          "dp": 1.206,
-          "c": 59.58,
-          "etf": "XLC",
-          "sectorName": "Communication Services",
-          "marketCap": 36331.83097093995,
-          "score": 77,
-          "signals": {
-            "beatMag": {
-              "score": 33,
-              "max": 33,
-              "detail": "34.4%"
-            },
-            "beatStreak": {
-              "score": 17,
-              "max": 17,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 15,
-              "max": 33,
-              "detail": "+1.21%"
-            },
-            "analyst": {
-              "score": 12,
-              "max": 17,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "TKO",
-          "name": "TKO Group Holdings Inc",
-          "dp": 2.0341,
-          "c": 197.64,
-          "etf": "XLC",
-          "sectorName": "Communication Services",
-          "marketCap": 37274.67539980113,
-          "score": 30,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 33,
-              "detail": "-1.0%"
-            },
-            "beatStreak": {
-              "score": 3,
-              "max": 17,
-              "detail": "1Q"
-            },
-            "momentum": {
-              "score": 15,
-              "max": 33,
-              "detail": "+2.03%"
-            },
-            "analyst": {
-              "score": 12,
-              "max": 17,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        }
-      ]
+      "afterFilter": 0,
+      "top": []
     }
   }
 }
