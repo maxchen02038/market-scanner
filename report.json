@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T02:44:12.760Z",
+  "generatedAt": "2026-12-08T03:18:13.138Z",
   "disclaimer": "These are momentum SIGNAL RANKINGS based on historical patterns, not predictions of future performance. For educational purposes only. Not financial advice.",
   "universeSize": 367,
-  "afterPreFilter": 108,
+  "afterPreFilter": 107,
   "sectors": [
     {
       "etf": "XLC",
@@ -97,6 +97,43 @@
         }
       },
       "marketCap": 15949.930678188244
+    },
+    {
+      "sym": "CBRE",
+      "name": "CBRE Group, Inc.",
+      "dp": 0.4997,
+      "c": 136.76,
+      "etf": "XLRE",
+      "sectorName": "Real Estate",
+      "score": 60,
+      "signals": {
+        "beatMag": {
+          "score": 11,
+          "max": 15,
+          "detail": "11.1%"
+        },
+        "beatStreak": {
+          "score": 15,
+          "max": 15,
+          "detail": "4Q"
+        },
+        "momentum": {
+          "score": 7,
+          "max": 31,
+          "detail": "+0.50%"
+        },
+        "analyst": {
+          "score": 27,
+          "max": 39,
+          "detail": "Buy"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 39413.720848445024
     },
     {
       "sym": "CRM",
@@ -210,6 +247,43 @@
       "marketCap": 123708.83514638795
     },
     {
+      "sym": "IRM",
+      "name": "Iron Mountain Inc",
+      "dp": -0.4263,
+      "c": 105.11,
+      "etf": "XLRE",
+      "sectorName": "Real Estate",
+      "score": 49,
+      "signals": {
+        "beatMag": {
+          "score": 7,
+          "max": 15,
+          "detail": "7.1%"
+        },
+        "beatStreak": {
+          "score": 15,
+          "max": 15,
+          "detail": "4Q"
+        },
+        "momentum": {
+          "score": 0,
+          "max": 31,
+          "detail": "-0.43%"
+        },
+        "analyst": {
+          "score": 27,
+          "max": 39,
+          "detail": "Buy"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 31305.30691926326
+    },
+    {
       "sym": "MSFT",
       "name": "Microsoft Corporation",
       "dp": 1.9044,
@@ -245,80 +319,6 @@
         }
       },
       "marketCap": 3405429.9366309866
-    },
-    {
-      "sym": "AZO",
-      "name": "AutoZone, Inc.",
-      "dp": 2.8948,
-      "c": 3237.06,
-      "etf": "XLY",
-      "sectorName": "Consumer Discretionary",
-      "score": 46,
-      "signals": {
-        "beatMag": {
-          "score": 6,
-          "max": 28,
-          "detail": "0.6%"
-        },
-        "beatStreak": {
-          "score": 11,
-          "max": 17,
-          "detail": "3Q"
-        },
-        "momentum": {
-          "score": 18,
-          "max": 39,
-          "detail": "+2.89%"
-        },
-        "analyst": {
-          "score": 11,
-          "max": 16,
-          "detail": "Buy"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 52098.348215637554
-    },
-    {
-      "sym": "EBAY",
-      "name": "eBay Inc.",
-      "dp": 1.398,
-      "c": 109.52,
-      "etf": "XLY",
-      "sectorName": "Consumer Discretionary",
-      "score": 46,
-      "signals": {
-        "beatMag": {
-          "score": 6,
-          "max": 28,
-          "detail": "3.8%"
-        },
-        "beatStreak": {
-          "score": 17,
-          "max": 17,
-          "detail": "4Q"
-        },
-        "momentum": {
-          "score": 18,
-          "max": 39,
-          "detail": "+1.40%"
-        },
-        "analyst": {
-          "score": 5,
-          "max": 16,
-          "detail": "Hold"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 48079.28095111341
     },
     {
       "sym": "AMT",
@@ -395,28 +395,28 @@
       "marketCap": 436192.4698668665
     },
     {
-      "sym": "EQIX",
-      "name": "Equinix, Inc.",
-      "dp": -0.6575,
-      "c": 1007.85,
+      "sym": "SBAC",
+      "name": "SBA Communications Corp",
+      "dp": 0.1541,
+      "c": 181.98,
       "etf": "XLRE",
       "sectorName": "Real Estate",
-      "score": 36,
+      "score": 37,
       "signals": {
         "beatMag": {
-          "score": 3,
+          "score": 0,
           "max": 15,
-          "detail": "0.3%"
+          "detail": "-1.7%"
         },
         "beatStreak": {
-          "score": 6,
+          "score": 3,
           "max": 15,
-          "detail": "2Q"
+          "detail": "1Q"
         },
         "momentum": {
-          "score": 0,
+          "score": 7,
           "max": 31,
-          "detail": "-0.66%"
+          "detail": "+0.15%"
         },
         "analyst": {
           "score": 27,
@@ -429,13 +429,13 @@
           "detail": "No data"
         }
       },
-      "marketCap": 99765.37962491109
+      "marketCap": 19003.805987765547
     }
   ],
   "summary": {
     "highestScore": 74,
     "highestScoreSymbol": "HAS",
-    "avgTop10": 51,
+    "avgTop10": 53,
     "leadingSector": "Communication Services",
     "laggingSector": "Information Technology"
   }

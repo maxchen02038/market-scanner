@@ -1,48 +1,11 @@
 {
-  "generatedAt": "2026-12-08T02:44:13.006Z",
+  "generatedAt": "2026-12-08T03:18:13.297Z",
   "sectors": {
     "XLK": {
       "name": "Information Technology",
       "scanned": 39,
       "afterFilter": 3,
       "top": [
-        {
-          "sym": "MSFT",
-          "name": "MSFT",
-          "dp": 1.9044,
-          "c": 458.57,
-          "etf": "XLK",
-          "sectorName": "Information Technology",
-          "marketCap": null,
-          "score": 18,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 39,
-              "detail": "—"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 17,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 18,
-              "max": 39,
-              "detail": "+1.90%"
-            },
-            "analyst": {
-              "score": 0,
-              "max": 5,
-              "detail": "No data"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
         {
           "sym": "AAPL",
           "name": "AAPL",
@@ -67,6 +30,43 @@
               "score": 18,
               "max": 39,
               "detail": "+1.04%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 5,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "MSFT",
+          "name": "MSFT",
+          "dp": 1.9044,
+          "c": 458.57,
+          "etf": "XLK",
+          "sectorName": "Information Technology",
+          "marketCap": null,
+          "score": 18,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 39,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 18,
+              "max": 39,
+              "detail": "+1.90%"
             },
             "analyst": {
               "score": 0,
@@ -273,19 +273,19 @@
           }
         },
         {
-          "sym": "SPGI",
-          "name": "S&P Global Inc.",
-          "dp": 1.3151,
-          "c": 475.33,
+          "sym": "PGR",
+          "name": "The Progressive Corporation",
+          "dp": 0.0436,
+          "c": 229.26,
           "etf": "XLF",
           "sectorName": "Financials",
-          "marketCap": 137798.1651743016,
-          "score": 34,
+          "marketCap": 132443.50691514392,
+          "score": 25,
           "signals": {
             "beatMag": {
-              "score": 0,
+              "score": 6,
               "max": 25,
-              "detail": "-0.1%"
+              "detail": "2.4%"
             },
             "beatStreak": {
               "score": 4,
@@ -293,14 +293,14 @@
               "detail": "1Q"
             },
             "momentum": {
-              "score": 17,
+              "score": 9,
               "max": 37,
-              "detail": "+1.32%"
+              "detail": "+0.04%"
             },
             "analyst": {
-              "score": 13,
+              "score": 6,
               "max": 19,
-              "detail": "Buy"
+              "detail": "Hold"
             },
             "target": {
               "score": 0,
