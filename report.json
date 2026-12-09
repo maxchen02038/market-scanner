@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-08T23:52:54.243Z",
+  "generatedAt": "2026-12-09T00:28:38.358Z",
   "disclaimer": "These are momentum SIGNAL RANKINGS based on historical patterns, not predictions of future performance. For educational purposes only. Not financial advice.",
   "universeSize": 367,
-  "afterPreFilter": 107,
+  "afterPreFilter": 108,
   "sectors": [
     {
       "etf": "XLC",
@@ -96,7 +96,7 @@
           "detail": "No data"
         }
       },
-      "marketCap": 57864.521527819554
+      "marketCap": 62088.88172324494
     },
     {
       "sym": "CRM",
@@ -133,7 +133,7 @@
           "detail": "No data"
         }
       },
-      "marketCap": 143447.1565993774
+      "marketCap": 145970.4854380041
     },
     {
       "sym": "FTNT",
@@ -170,7 +170,7 @@
           "detail": "No data"
         }
       },
-      "marketCap": 123717.7794895518
+      "marketCap": 135594.36255663494
     },
     {
       "sym": "HAS",
@@ -207,7 +207,7 @@
           "detail": "No data"
         }
       },
-      "marketCap": 15949.930678188244
+      "marketCap": 16375.112708017887
     },
     {
       "sym": "CCL",
@@ -244,7 +244,7 @@
           "detail": "No data"
         }
       },
-      "marketCap": 38213.81985581875
+      "marketCap": 39007.13932151865
     },
     {
       "sym": "KMX",
@@ -281,7 +281,7 @@
           "detail": "No data"
         }
       },
-      "marketCap": 7064.493438966531
+      "marketCap": 7219.21138639582
     },
     {
       "sym": "ORCL",
@@ -318,44 +318,7 @@
           "detail": "No data"
         }
       },
-      "marketCap": 294821.6945391756
-    },
-    {
-      "sym": "CBRE",
-      "name": "CBRE Group, Inc.",
-      "dp": 1.5136,
-      "c": 138.83,
-      "etf": "XLRE",
-      "sectorName": "Real Estate",
-      "score": 67,
-      "signals": {
-        "beatMag": {
-          "score": 11,
-          "max": 15,
-          "detail": "11.1%"
-        },
-        "beatStreak": {
-          "score": 15,
-          "max": 15,
-          "detail": "4Q"
-        },
-        "momentum": {
-          "score": 14,
-          "max": 31,
-          "detail": "+1.51%"
-        },
-        "analyst": {
-          "score": 27,
-          "max": 39,
-          "detail": "Buy"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 39413.720848445024
+      "marketCap": 302223.35636938864
     },
     {
       "sym": "IT",
@@ -392,7 +355,7 @@
           "detail": "No data"
         }
       },
-      "marketCap": 11796.844022421154
+      "marketCap": 12059.261752590503
     },
     {
       "sym": "CDNS",
@@ -429,13 +392,50 @@
           "detail": "No data"
         }
       },
-      "marketCap": 79608.32109380623
+      "marketCap": 84234.35657852762
+    },
+    {
+      "sym": "ANET",
+      "name": "Arista Networks, Inc.",
+      "dp": 1.2657,
+      "c": 193.62,
+      "etf": "XLK",
+      "sectorName": "Information Technology",
+      "score": 57,
+      "signals": {
+        "beatMag": {
+          "score": 18,
+          "max": 39,
+          "detail": "8.6%"
+        },
+        "beatStreak": {
+          "score": 17,
+          "max": 17,
+          "detail": "4Q"
+        },
+        "momentum": {
+          "score": 18,
+          "max": 39,
+          "detail": "+1.27%"
+        },
+        "analyst": {
+          "score": 4,
+          "max": 5,
+          "detail": "Buy"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 244619.95789206997
     }
   ],
   "summary": {
     "highestScore": 89,
     "highestScoreSymbol": "HPE",
-    "avgTop10": 72,
+    "avgTop10": 71,
     "leadingSector": "Communication Services",
     "laggingSector": "Materials"
   }
