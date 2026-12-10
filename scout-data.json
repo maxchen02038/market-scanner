@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:51:33.097Z",
+  "generatedAt": "2026-12-10T04:50:21.281Z",
   "sectors": {
     "XLK": {
       "name": "Information Technology",
@@ -636,7 +636,7 @@
     "XLY": {
       "name": "Consumer Discretionary",
       "scanned": 40,
-      "afterFilter": 11,
+      "afterFilter": 10,
       "top": [
         {
           "sym": "NKE",
@@ -787,19 +787,19 @@
           }
         },
         {
-          "sym": "CMG",
-          "name": "Chipotle Mexican Grill, Inc.",
-          "dp": 6.9463,
-          "c": 40.8,
+          "sym": "ROST",
+          "name": "Ross Stores Inc",
+          "dp": 0.1644,
+          "c": 194.99,
           "etf": "XLY",
           "sectorName": "Consumer Discretionary",
-          "marketCap": 51610.98106839319,
-          "score": 40,
+          "marketCap": 62014.977720715426,
+          "score": 33,
           "signals": {
             "beatMag": {
-              "score": 0,
+              "score": 13,
               "max": 28,
-              "detail": "-0.7%"
+              "detail": "5.3%"
             },
             "beatStreak": {
               "score": 0,
@@ -807,9 +807,9 @@
               "detail": "0Q"
             },
             "momentum": {
-              "score": 29,
+              "score": 9,
               "max": 39,
-              "detail": "+6.95%"
+              "detail": "+0.16%"
             },
             "analyst": {
               "score": 11,
@@ -840,237 +840,14 @@
     "XLU": {
       "name": "Utilities",
       "scanned": 30,
-      "afterFilter": 5,
-      "top": [
-        {
-          "sym": "NRG",
-          "name": "NRG Energy Inc",
-          "dp": 4.5122,
-          "c": 101.45,
-          "etf": "XLU",
-          "sectorName": "Utilities",
-          "marketCap": 21306.659398836407,
-          "score": 10,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 14,
-              "detail": "—"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 22,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 10,
-              "max": 21,
-              "detail": "+4.51%"
-            },
-            "analyst": {
-              "score": 0,
-              "max": 43,
-              "detail": "No data"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "PCG",
-          "name": "PG&E Corp",
-          "dp": 0.2098,
-          "c": 14.33,
-          "etf": "XLU",
-          "sectorName": "Utilities",
-          "marketCap": 31560.81784250559,
-          "score": 5,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 14,
-              "detail": "—"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 22,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 5,
-              "max": 21,
-              "detail": "+0.21%"
-            },
-            "analyst": {
-              "score": 0,
-              "max": 43,
-              "detail": "No data"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "CNP",
-          "name": "CenterPoint Energy, Inc.",
-          "dp": 0.7971,
-          "c": 41.73,
-          "etf": "XLU",
-          "sectorName": "Utilities",
-          "marketCap": 27661.96834082029,
-          "score": 5,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 14,
-              "detail": "—"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 22,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 5,
-              "max": 21,
-              "detail": "+0.80%"
-            },
-            "analyst": {
-              "score": 0,
-              "max": 43,
-              "detail": "No data"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "PNW",
-          "name": "Pinnacle West Capital Corporation",
-          "dp": 0.1084,
-          "c": 101.56,
-          "etf": "XLU",
-          "sectorName": "Utilities",
-          "marketCap": 12309.193744862296,
-          "score": 5,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 14,
-              "detail": "—"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 22,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 5,
-              "max": 21,
-              "detail": "+0.11%"
-            },
-            "analyst": {
-              "score": 0,
-              "max": 43,
-              "detail": "No data"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "LNT",
-          "name": "Alliant Energy Corp",
-          "dp": 0.0276,
-          "c": 72.49,
-          "etf": "XLU",
-          "sectorName": "Utilities",
-          "marketCap": 18801.127327363873,
-          "score": 5,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 14,
-              "detail": "—"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 22,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 5,
-              "max": 21,
-              "detail": "+0.03%"
-            },
-            "analyst": {
-              "score": 0,
-              "max": 43,
-              "detail": "No data"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        }
-      ]
+      "afterFilter": 0,
+      "top": []
     },
     "XLC": {
       "name": "Communication Services",
       "scanned": 23,
       "afterFilter": 7,
       "top": [
-        {
-          "sym": "TTWO",
-          "name": "Take-Two Interactive Software, Inc.",
-          "dp": 1.3784,
-          "c": 240.51,
-          "etf": "XLC",
-          "sectorName": "Communication Services",
-          "marketCap": 45026.716492470914,
-          "score": 77,
-          "signals": {
-            "beatMag": {
-              "score": 33,
-              "max": 33,
-              "detail": "23.4%"
-            },
-            "beatStreak": {
-              "score": 17,
-              "max": 17,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 15,
-              "max": 33,
-              "detail": "+1.38%"
-            },
-            "analyst": {
-              "score": 12,
-              "max": 17,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
         {
           "sym": "NWS",
           "name": "News Corporation",
@@ -1109,80 +886,6 @@
           }
         },
         {
-          "sym": "LYV",
-          "name": "Live Nation Entertainment, Inc.",
-          "dp": 0.6239,
-          "c": 193.55,
-          "etf": "XLC",
-          "sectorName": "Communication Services",
-          "marketCap": 45606.93608740318,
-          "score": 60,
-          "signals": {
-            "beatMag": {
-              "score": 33,
-              "max": 33,
-              "detail": "20.3%"
-            },
-            "beatStreak": {
-              "score": 7,
-              "max": 17,
-              "detail": "2Q"
-            },
-            "momentum": {
-              "score": 8,
-              "max": 33,
-              "detail": "+0.62%"
-            },
-            "analyst": {
-              "score": 12,
-              "max": 17,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "TKO",
-          "name": "TKO Group Holdings Inc",
-          "dp": 1.0566,
-          "c": 213.28,
-          "etf": "XLC",
-          "sectorName": "Communication Services",
-          "marketCap": 40224.36252538147,
-          "score": 30,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 33,
-              "detail": "-1.0%"
-            },
-            "beatStreak": {
-              "score": 3,
-              "max": 17,
-              "detail": "1Q"
-            },
-            "momentum": {
-              "score": 15,
-              "max": 33,
-              "detail": "+1.06%"
-            },
-            "analyst": {
-              "score": 12,
-              "max": 17,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
           "sym": "CHTR",
           "name": "Charter Communications, Inc.",
           "dp": 2.0629,
@@ -1206,6 +909,117 @@
               "score": 15,
               "max": 33,
               "detail": "+2.06%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 17,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "TKO",
+          "name": "TKO Group Holdings Inc",
+          "dp": 1.0566,
+          "c": 213.28,
+          "etf": "XLC",
+          "sectorName": "Communication Services",
+          "marketCap": 40224.36252538147,
+          "score": 15,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 33,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 15,
+              "max": 33,
+              "detail": "+1.06%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 17,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "TTWO",
+          "name": "Take-Two Interactive Software, Inc.",
+          "dp": 1.3784,
+          "c": 240.51,
+          "etf": "XLC",
+          "sectorName": "Communication Services",
+          "marketCap": 45026.716492470914,
+          "score": 15,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 33,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 15,
+              "max": 33,
+              "detail": "+1.38%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 17,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "DIS",
+          "name": "The Walt Disney Company",
+          "dp": 0.0751,
+          "c": 133.17,
+          "etf": "XLC",
+          "sectorName": "Communication Services",
+          "marketCap": 227458.3227527098,
+          "score": 8,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 33,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 8,
+              "max": 33,
+              "detail": "+0.08%"
             },
             "analyst": {
               "score": 0,
