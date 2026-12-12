@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-12T06:17:02.219Z",
+  "generatedAt": "2026-12-12T06:53:04.855Z",
   "disclaimer": "These are momentum SIGNAL RANKINGS based on historical patterns, not predictions of future performance. For educational purposes only. Not financial advice.",
   "universeSize": 367,
-  "afterPreFilter": 107,
+  "afterPreFilter": 108,
   "sectors": [
     {
       "etf": "XLC",
@@ -247,43 +247,6 @@
       "marketCap": 137043.49
     },
     {
-      "sym": "CBRE",
-      "name": "CBRE Group, Inc.",
-      "dp": 1.779,
-      "c": 135.02,
-      "etf": "XLRE",
-      "sectorName": "Real Estate",
-      "score": 67,
-      "signals": {
-        "beatMag": {
-          "score": 11,
-          "max": 15,
-          "detail": "11.1%"
-        },
-        "beatStreak": {
-          "score": 15,
-          "max": 15,
-          "detail": "4Q"
-        },
-        "momentum": {
-          "score": 14,
-          "max": 31,
-          "detail": "+1.78%"
-        },
-        "analyst": {
-          "score": 27,
-          "max": 39,
-          "detail": "Buy"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 38912.259902941965
-    },
-    {
       "sym": "IP",
       "name": "International Paper Co",
       "dp": 2.6762,
@@ -430,12 +393,49 @@
         }
       },
       "marketCap": 32381.30658416084
+    },
+    {
+      "sym": "AMD",
+      "name": "Advanced Micro Devices, Inc.",
+      "dp": 3.1489,
+      "c": 420.28,
+      "etf": "XLK",
+      "sectorName": "Information Technology",
+      "score": 57,
+      "signals": {
+        "beatMag": {
+          "score": 18,
+          "max": 39,
+          "detail": "6.9%"
+        },
+        "beatStreak": {
+          "score": 17,
+          "max": 17,
+          "detail": "4Q"
+        },
+        "momentum": {
+          "score": 18,
+          "max": 39,
+          "detail": "+3.15%"
+        },
+        "analyst": {
+          "score": 4,
+          "max": 5,
+          "detail": "Buy"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 689295.9028043271
     }
   ],
   "summary": {
     "highestScore": 89,
     "highestScoreSymbol": "MU",
-    "avgTop10": 67,
+    "avgTop10": 66,
     "leadingSector": "Communication Services",
     "laggingSector": "Energy"
   }
