@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-17T18:47:43.431Z",
+  "generatedAt": "2026-12-18T17:58:36.501Z",
   "sectors": {
     "XLK": {
       "name": "Information Technology",
       "scanned": 39,
-      "afterFilter": 36,
+      "afterFilter": 27,
       "top": [
         {
           "sym": "HPE",
           "name": "Hewlett Packard Enterprise Company",
-          "dp": 6.2444,
-          "c": 47.13,
+          "dp": 1.6543,
+          "c": 47.93,
           "etf": "XLK",
           "sectorName": "Information Technology",
-          "marketCap": 58270.27064003096,
-          "score": 89,
+          "marketCap": 61935.151889391345,
+          "score": 78,
           "signals": {
             "beatMag": {
               "score": 39,
@@ -27,9 +27,9 @@
               "detail": "4Q"
             },
             "momentum": {
-              "score": 29,
+              "score": 18,
               "max": 39,
-              "detail": "+6.24%"
+              "detail": "+1.65%"
             },
             "analyst": {
               "score": 4,
@@ -44,19 +44,19 @@
           }
         },
         {
-          "sym": "INTC",
-          "name": "Intel Corp",
-          "dp": 8.3691,
-          "c": 58.14,
+          "sym": "FTNT",
+          "name": "Fortinet, Inc.",
+          "dp": 5.2652,
+          "c": 188.93,
           "etf": "XLK",
           "sectorName": "Information Technology",
-          "marketCap": 285149.748304359,
-          "score": 87,
+          "marketCap": 131865.7146226123,
+          "score": 76,
           "signals": {
             "beatMag": {
-              "score": 39,
+              "score": 28,
               "max": 39,
-              "detail": "67.5%"
+              "detail": "14.9%"
             },
             "beatStreak": {
               "score": 17,
@@ -66,7 +66,7 @@
             "momentum": {
               "score": 29,
               "max": 39,
-              "detail": "+8.37%"
+              "detail": "+5.27%"
             },
             "analyst": {
               "score": 2,
@@ -83,12 +83,12 @@
         {
           "sym": "SMCI",
           "name": "Super Micro Computer Inc",
-          "dp": 7.8125,
-          "c": 24.84,
+          "dp": 0.511,
+          "c": 25.57,
           "etf": "XLK",
           "sectorName": "Information Technology",
-          "marketCap": 15240.226047635842,
-          "score": 87,
+          "marketCap": 16827.75014122917,
+          "score": 67,
           "signals": {
             "beatMag": {
               "score": 39,
@@ -101,9 +101,9 @@
               "detail": "4Q"
             },
             "momentum": {
-              "score": 29,
+              "score": 9,
               "max": 39,
-              "detail": "+7.81%"
+              "detail": "+0.51%"
             },
             "analyst": {
               "score": 2,
@@ -118,19 +118,19 @@
           }
         },
         {
-          "sym": "AMD",
-          "name": "Advanced Micro Devices, Inc.",
-          "dp": 10.3488,
-          "c": 501.48,
+          "sym": "IT",
+          "name": "Gartner, Inc.",
+          "dp": 2.3697,
+          "c": 173.23,
           "etf": "XLK",
           "sectorName": "Information Technology",
-          "marketCap": 745337.6798373975,
-          "score": 78,
+          "marketCap": 10674.626538245915,
+          "score": 65,
           "signals": {
             "beatMag": {
-              "score": 18,
+              "score": 28,
               "max": 39,
-              "detail": "6.9%"
+              "detail": "13.9%"
             },
             "beatStreak": {
               "score": 17,
@@ -138,14 +138,14 @@
               "detail": "4Q"
             },
             "momentum": {
-              "score": 39,
+              "score": 18,
               "max": 39,
-              "detail": "+10.35%"
+              "detail": "+2.37%"
             },
             "analyst": {
-              "score": 4,
+              "score": 2,
               "max": 5,
-              "detail": "Buy"
+              "detail": "Hold"
             },
             "target": {
               "score": 0,
@@ -155,19 +155,19 @@
           }
         },
         {
-          "sym": "MU",
-          "name": "Micron Technology, Inc.",
-          "dp": 4.2916,
-          "c": 836.2,
+          "sym": "ANET",
+          "name": "Arista Networks, Inc.",
+          "dp": 2.8679,
+          "c": 225.97,
           "etf": "XLK",
           "sectorName": "Information Technology",
-          "marketCap": 1027040.3468759333,
-          "score": 78,
+          "marketCap": 277531.59368154017,
+          "score": 57,
           "signals": {
             "beatMag": {
-              "score": 39,
+              "score": 18,
               "max": 39,
-              "detail": "16.2%"
+              "detail": "8.6%"
             },
             "beatStreak": {
               "score": 17,
@@ -177,7 +177,7 @@
             "momentum": {
               "score": 18,
               "max": 39,
-              "detail": "+4.29%"
+              "detail": "+2.87%"
             },
             "analyst": {
               "score": 4,
@@ -196,148 +196,37 @@
     "XLF": {
       "name": "Financials",
       "scanned": 40,
-      "afterFilter": 17,
+      "afterFilter": 19,
       "top": [
-        {
-          "sym": "JPM",
-          "name": "JPMorgan Chase & Co.",
-          "dp": 2.9417,
-          "c": 300.6,
-          "etf": "XLF",
-          "sectorName": "Financials",
-          "marketCap": 775464.5746642062,
-          "score": 17,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 25,
-              "detail": "—"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 19,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 17,
-              "max": 37,
-              "detail": "+2.94%"
-            },
-            "analyst": {
-              "score": 0,
-              "max": 19,
-              "detail": "No data"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "WFC",
-          "name": "Wells Fargo & Company",
-          "dp": 3.3001,
-          "c": 76.69,
-          "etf": "XLF",
-          "sectorName": "Financials",
-          "marketCap": 250354.32,
-          "score": 17,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 25,
-              "detail": "—"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 19,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 17,
-              "max": 37,
-              "detail": "+3.30%"
-            },
-            "analyst": {
-              "score": 0,
-              "max": 19,
-              "detail": "No data"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "BAC",
-          "name": "Bank of America Corporation",
-          "dp": 2.8584,
-          "c": 46.06,
-          "etf": "XLF",
-          "sectorName": "Financials",
-          "marketCap": 308991.35192164575,
-          "score": 17,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 25,
-              "detail": "—"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 19,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 17,
-              "max": 37,
-              "detail": "+2.86%"
-            },
-            "analyst": {
-              "score": 0,
-              "max": 19,
-              "detail": "No data"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
         {
           "sym": "MS",
           "name": "Morgan Stanley",
-          "dp": 3.6626,
-          "c": 167.27,
+          "dp": 1.0489,
+          "c": 169.56,
           "etf": "XLF",
           "sectorName": "Financials",
-          "marketCap": 252212.7600738079,
-          "score": 17,
+          "marketCap": 262278.7545317402,
+          "score": 61,
           "signals": {
             "beatMag": {
-              "score": 0,
+              "score": 12,
               "max": 25,
-              "detail": "—"
+              "detail": "8.2%"
             },
             "beatStreak": {
-              "score": 0,
+              "score": 19,
               "max": 19,
-              "detail": "0Q"
+              "detail": "4Q"
             },
             "momentum": {
               "score": 17,
               "max": 37,
-              "detail": "+3.66%"
+              "detail": "+1.05%"
             },
             "analyst": {
-              "score": 0,
+              "score": 13,
               "max": 19,
-              "detail": "No data"
+              "detail": "Buy"
             },
             "target": {
               "score": 0,
@@ -349,32 +238,143 @@
         {
           "sym": "GS",
           "name": "The Goldman Sachs Group, Inc.",
-          "dp": 2.8804,
-          "c": 815.78,
+          "dp": 1.4745,
+          "c": 826.52,
           "etf": "XLF",
           "sectorName": "Financials",
-          "marketCap": 228711.33526874185,
-          "score": 17,
+          "marketCap": 234932.8674450499,
+          "score": 61,
           "signals": {
             "beatMag": {
-              "score": 0,
+              "score": 25,
               "max": 25,
-              "detail": "—"
+              "detail": "21.8%"
             },
             "beatStreak": {
-              "score": 0,
+              "score": 19,
               "max": 19,
-              "detail": "0Q"
+              "detail": "4Q"
             },
             "momentum": {
               "score": 17,
               "max": 37,
-              "detail": "+2.88%"
+              "detail": "+1.47%"
             },
             "analyst": {
               "score": 0,
               "max": 19,
+              "detail": "Sell"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
               "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "BLK",
+          "name": "BlackRock, Inc.",
+          "dp": 1.7922,
+          "c": 1112.63,
+          "etf": "XLF",
+          "sectorName": "Financials",
+          "marketCap": 177105.64226920932,
+          "score": 61,
+          "signals": {
+            "beatMag": {
+              "score": 12,
+              "max": 25,
+              "detail": "8.8%"
+            },
+            "beatStreak": {
+              "score": 19,
+              "max": 19,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 17,
+              "max": 37,
+              "detail": "+1.79%"
+            },
+            "analyst": {
+              "score": 13,
+              "max": 19,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "C",
+          "name": "Citigroup Inc.",
+          "dp": 2.2074,
+          "c": 110.66,
+          "etf": "XLF",
+          "sectorName": "Financials",
+          "marketCap": 179208.98617006562,
+          "score": 61,
+          "signals": {
+            "beatMag": {
+              "score": 12,
+              "max": 25,
+              "detail": "9.3%"
+            },
+            "beatStreak": {
+              "score": 19,
+              "max": 19,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 17,
+              "max": 37,
+              "detail": "+2.21%"
+            },
+            "analyst": {
+              "score": 13,
+              "max": 19,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "AXP",
+          "name": "American Express Company",
+          "dp": 1.9925,
+          "c": 304.06,
+          "etf": "XLF",
+          "sectorName": "Financials",
+          "marketCap": 199904.96788743875,
+          "score": 49,
+          "signals": {
+            "beatMag": {
+              "score": 6,
+              "max": 25,
+              "detail": "2.3%"
+            },
+            "beatStreak": {
+              "score": 13,
+              "max": 19,
+              "detail": "3Q"
+            },
+            "momentum": {
+              "score": 17,
+              "max": 37,
+              "detail": "+1.99%"
+            },
+            "analyst": {
+              "score": 13,
+              "max": 19,
+              "detail": "Buy"
             },
             "target": {
               "score": 0,
@@ -394,74 +394,37 @@
     "XLV": {
       "name": "Health Care",
       "scanned": 40,
-      "afterFilter": 24,
+      "afterFilter": 9,
       "top": [
         {
-          "sym": "MRNA",
-          "name": "Moderna, Inc.",
-          "dp": 18.3942,
-          "c": 261.45,
+          "sym": "BIIB",
+          "name": "Biogen Inc.",
+          "dp": 1.0657,
+          "c": 299.68,
           "etf": "XLV",
           "sectorName": "Health Care",
-          "marketCap": 89352.45117157581,
-          "score": 70,
+          "marketCap": 43831.64976693716,
+          "score": 17,
           "signals": {
             "beatMag": {
-              "score": 13,
-              "max": 18,
-              "detail": "14.9%"
-            },
-            "beatStreak": {
-              "score": 9,
-              "max": 9,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 37,
-              "max": 37,
-              "detail": "+18.39%"
-            },
-            "analyst": {
-              "score": 11,
-              "max": 36,
-              "detail": "Hold"
-            },
-            "target": {
               "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "ELV",
-          "name": "Elevance Health Inc",
-          "dp": 1.4598,
-          "c": 362.81,
-          "etf": "XLV",
-          "sectorName": "Health Care",
-          "marketCap": 77259.42411135057,
-          "score": 69,
-          "signals": {
-            "beatMag": {
-              "score": 18,
               "max": 18,
-              "detail": "22.1%"
+              "detail": "—"
             },
             "beatStreak": {
-              "score": 9,
+              "score": 0,
               "max": 9,
-              "detail": "4Q"
+              "detail": "0Q"
             },
             "momentum": {
               "score": 17,
               "max": 37,
-              "detail": "+1.46%"
+              "detail": "+1.07%"
             },
             "analyst": {
-              "score": 25,
+              "score": 0,
               "max": 36,
-              "detail": "Buy"
+              "detail": "No data"
             },
             "target": {
               "score": 0,
@@ -471,108 +434,145 @@
           }
         },
         {
-          "sym": "CVS",
-          "name": "CVS Health Corporation",
-          "dp": 0.2867,
-          "c": 76.96,
+          "sym": "COR",
+          "name": "Cencora, Inc.",
+          "dp": 1.789,
+          "c": 355.61,
           "etf": "XLV",
           "sectorName": "Health Care",
-          "marketCap": 98186.85688323434,
-          "score": 61,
+          "marketCap": 66511.08110000091,
+          "score": 17,
           "signals": {
             "beatMag": {
-              "score": 18,
-              "max": 18,
-              "detail": "22.0%"
-            },
-            "beatStreak": {
-              "score": 9,
-              "max": 9,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 9,
-              "max": 37,
-              "detail": "+0.29%"
-            },
-            "analyst": {
-              "score": 25,
-              "max": 36,
-              "detail": "Buy"
-            },
-            "target": {
               "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "REGN",
-          "name": "Regeneron Pharmaceuticals, Inc.",
-          "dp": 0.3755,
-          "c": 1026.36,
-          "etf": "XLV",
-          "sectorName": "Health Care",
-          "marketCap": 105759.97640498805,
-          "score": 61,
-          "signals": {
-            "beatMag": {
-              "score": 18,
               "max": 18,
-              "detail": "16.8%"
+              "detail": "—"
             },
             "beatStreak": {
-              "score": 9,
-              "max": 9,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 9,
-              "max": 37,
-              "detail": "+0.38%"
-            },
-            "analyst": {
-              "score": 25,
-              "max": 36,
-              "detail": "Buy"
-            },
-            "target": {
               "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "DXCM",
-          "name": "Dexcom Inc",
-          "dp": 1.5924,
-          "c": 79.11,
-          "etf": "XLV",
-          "sectorName": "Health Care",
-          "marketCap": 29041.689551311883,
-          "score": 52,
-          "signals": {
-            "beatMag": {
-              "score": 4,
-              "max": 18,
-              "detail": "0.9%"
-            },
-            "beatStreak": {
-              "score": 6,
               "max": 9,
-              "detail": "3Q"
+              "detail": "0Q"
             },
             "momentum": {
               "score": 17,
               "max": 37,
-              "detail": "+1.59%"
+              "detail": "+1.79%"
             },
             "analyst": {
-              "score": 25,
+              "score": 0,
               "max": 36,
-              "detail": "Buy"
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "RMD",
+          "name": "ResMed Inc.",
+          "dp": 2.5053,
+          "c": 243.04,
+          "etf": "XLV",
+          "sectorName": "Health Care",
+          "marketCap": 33349.791982674586,
+          "score": 17,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 18,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 9,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 17,
+              "max": 37,
+              "detail": "+2.51%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 36,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "CAH",
+          "name": "Cardinal Health, Inc.",
+          "dp": 2.2697,
+          "c": 270.35,
+          "etf": "XLV",
+          "sectorName": "Health Care",
+          "marketCap": 61100.97461917208,
+          "score": 17,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 18,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 9,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 17,
+              "max": 37,
+              "detail": "+2.27%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 36,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "HUM",
+          "name": "Humana Inc.",
+          "dp": 0.2773,
+          "c": 430.3,
+          "etf": "XLV",
+          "sectorName": "Health Care",
+          "marketCap": 51537.50677778169,
+          "score": 9,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 18,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 9,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 9,
+              "max": 37,
+              "detail": "+0.28%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 36,
+              "detail": "No data"
             },
             "target": {
               "score": 0,
@@ -586,22 +586,22 @@
     "XLP": {
       "name": "Consumer Staples",
       "scanned": 33,
-      "afterFilter": 8,
+      "afterFilter": 28,
       "top": [
         {
-          "sym": "KDP",
-          "name": "Keurig Dr Pepper Inc",
-          "dp": 0.7733,
-          "c": 32.58,
+          "sym": "LW",
+          "name": "Lamb Weston Holdings, Inc.",
+          "dp": 1.7347,
+          "c": 51.61,
           "etf": "XLP",
           "sectorName": "Consumer Staples",
-          "marketCap": 45873.66420500279,
-          "score": 53,
+          "marketCap": 6989.6027062331295,
+          "score": 71,
           "signals": {
             "beatMag": {
-              "score": 7,
+              "score": 29,
               "max": 29,
-              "detail": "3.8%"
+              "detail": "19.0%"
             },
             "beatStreak": {
               "score": 24,
@@ -609,83 +609,9 @@
               "detail": "4Q"
             },
             "momentum": {
-              "score": 6,
+              "score": 11,
               "max": 24,
-              "detail": "+0.77%"
-            },
-            "analyst": {
-              "score": 16,
-              "max": 23,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "PM",
-          "name": "Philip Morris International Inc.",
-          "dp": 0.7114,
-          "c": 178.37,
-          "etf": "XLP",
-          "sectorName": "Consumer Staples",
-          "marketCap": 276053.50033858325,
-          "score": 45,
-          "signals": {
-            "beatMag": {
-              "score": 7,
-              "max": 29,
-              "detail": "1.3%"
-            },
-            "beatStreak": {
-              "score": 16,
-              "max": 24,
-              "detail": "3Q"
-            },
-            "momentum": {
-              "score": 6,
-              "max": 24,
-              "detail": "+0.71%"
-            },
-            "analyst": {
-              "score": 16,
-              "max": 23,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "GIS",
-          "name": "General Mills Inc",
-          "dp": 0.066,
-          "c": 30.31,
-          "etf": "XLP",
-          "sectorName": "Consumer Staples",
-          "marketCap": 16195.673443745764,
-          "score": 30,
-          "signals": {
-            "beatMag": {
-              "score": 7,
-              "max": 29,
-              "detail": "3.6%"
-            },
-            "beatStreak": {
-              "score": 10,
-              "max": 24,
-              "detail": "2Q"
-            },
-            "momentum": {
-              "score": 6,
-              "max": 24,
-              "detail": "+0.07%"
+              "detail": "+1.73%"
             },
             "analyst": {
               "score": 7,
@@ -700,29 +626,66 @@
           }
         },
         {
-          "sym": "MNST",
-          "name": "Monster Beverage Corporation",
-          "dp": 0.6145,
-          "c": 44.21,
+          "sym": "HSY",
+          "name": "The Hershey Company",
+          "dp": 0.5331,
+          "c": 169.72,
           "etf": "XLP",
           "sectorName": "Consumer Staples",
-          "marketCap": 86013.07331021338,
-          "score": 29,
+          "marketCap": 33929.554659096844,
+          "score": 66,
           "signals": {
             "beatMag": {
-              "score": 7,
+              "score": 29,
               "max": 29,
-              "detail": "2.8%"
+              "detail": "22.6%"
             },
             "beatStreak": {
-              "score": 0,
+              "score": 24,
               "max": 24,
-              "detail": "0Q"
+              "detail": "4Q"
             },
             "momentum": {
               "score": 6,
               "max": 24,
-              "detail": "+0.61%"
+              "detail": "+0.53%"
+            },
+            "analyst": {
+              "score": 7,
+              "max": 23,
+              "detail": "Hold"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "STZ",
+          "name": "Constellation Brands, Inc.",
+          "dp": 1.083,
+          "c": 137.21,
+          "etf": "XLP",
+          "sectorName": "Consumer Staples",
+          "marketCap": 22970.145926561778,
+          "score": 65,
+          "signals": {
+            "beatMag": {
+              "score": 14,
+              "max": 29,
+              "detail": "8.6%"
+            },
+            "beatStreak": {
+              "score": 24,
+              "max": 24,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 11,
+              "max": 24,
+              "detail": "+1.08%"
             },
             "analyst": {
               "score": 16,
@@ -737,29 +700,66 @@
           }
         },
         {
-          "sym": "PEP",
-          "name": "PepsiCo, Inc.",
-          "dp": 0.191,
-          "c": 136.36,
+          "sym": "SJM",
+          "name": "The J. M. Smucker Company",
+          "dp": 1.5024,
+          "c": 125.66,
           "etf": "XLP",
           "sectorName": "Consumer Staples",
-          "marketCap": 185469.06301939356,
-          "score": 25,
+          "marketCap": 13240.577357009812,
+          "score": 65,
           "signals": {
             "beatMag": {
-              "score": 7,
+              "score": 14,
               "max": 29,
-              "detail": "0.6%"
+              "detail": "9.6%"
             },
             "beatStreak": {
-              "score": 5,
+              "score": 24,
               "max": 24,
-              "detail": "1Q"
+              "detail": "4Q"
             },
             "momentum": {
-              "score": 6,
+              "score": 11,
               "max": 24,
-              "detail": "+0.19%"
+              "detail": "+1.50%"
+            },
+            "analyst": {
+              "score": 16,
+              "max": 23,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "TGT",
+          "name": "Target Corp",
+          "dp": 2.5676,
+          "c": 167.38,
+          "etf": "XLP",
+          "sectorName": "Consumer Staples",
+          "marketCap": 73882.98539553469,
+          "score": 63,
+          "signals": {
+            "beatMag": {
+              "score": 21,
+              "max": 29,
+              "detail": "14.8%"
+            },
+            "beatStreak": {
+              "score": 24,
+              "max": 24,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 11,
+              "max": 24,
+              "detail": "+2.57%"
             },
             "analyst": {
               "score": 7,
@@ -778,40 +778,598 @@
     "XLI": {
       "name": "Industrials",
       "scanned": 40,
-      "afterFilter": 0,
-      "top": []
+      "afterFilter": 17,
+      "top": [
+        {
+          "sym": "GE",
+          "name": "General Electric Company",
+          "dp": 1.7689,
+          "c": 337.72,
+          "etf": "XLI",
+          "sectorName": "Industrials",
+          "marketCap": 342917.85061541526,
+          "score": 61,
+          "signals": {
+            "beatMag": {
+              "score": 11,
+              "max": 24,
+              "detail": "8.5%"
+            },
+            "beatStreak": {
+              "score": 18,
+              "max": 18,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 16,
+              "max": 35,
+              "detail": "+1.77%"
+            },
+            "analyst": {
+              "score": 16,
+              "max": 23,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "CAT",
+          "name": "Caterpillar Inc",
+          "dp": 0.8093,
+          "c": 574.25,
+          "etf": "XLI",
+          "sectorName": "Industrials",
+          "marketCap": 260663.94946353362,
+          "score": 44,
+          "signals": {
+            "beatMag": {
+              "score": 18,
+              "max": 24,
+              "detail": "14.8%"
+            },
+            "beatStreak": {
+              "score": 18,
+              "max": 18,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 8,
+              "max": 35,
+              "detail": "+0.81%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 23,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "RTX",
+          "name": "RTX Corporation",
+          "dp": 2.3552,
+          "c": 201.22,
+          "etf": "XLI",
+          "sectorName": "Industrials",
+          "marketCap": 265286.518893881,
+          "score": 32,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 24,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 18,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 16,
+              "max": 35,
+              "detail": "+2.36%"
+            },
+            "analyst": {
+              "score": 16,
+              "max": 23,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "UNP",
+          "name": "Union Pacific Corporation",
+          "dp": 1.3129,
+          "c": 282.44,
+          "etf": "XLI",
+          "sectorName": "Industrials",
+          "marketCap": 180652.129883,
+          "score": 16,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 24,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 18,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 16,
+              "max": 35,
+              "detail": "+1.31%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 23,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "ETN",
+          "name": "Eaton Corporation PLC",
+          "dp": 1.2783,
+          "c": 335.92,
+          "etf": "XLI",
+          "sectorName": "Industrials",
+          "marketCap": 128857.67600814007,
+          "score": 16,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 24,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 18,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 16,
+              "max": 35,
+              "detail": "+1.28%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 23,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        }
+      ]
     },
     "XLY": {
       "name": "Consumer Discretionary",
       "scanned": 40,
-      "afterFilter": 0,
-      "top": []
+      "afterFilter": 33,
+      "top": [
+        {
+          "sym": "KMX",
+          "name": "Carmax Inc",
+          "dp": 6.7863,
+          "c": 60.11,
+          "etf": "XLY",
+          "sectorName": "Consumer Discretionary",
+          "marketCap": 7989.960481945973,
+          "score": 79,
+          "signals": {
+            "beatMag": {
+              "score": 28,
+              "max": 28,
+              "detail": "50.2%"
+            },
+            "beatStreak": {
+              "score": 17,
+              "max": 17,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 29,
+              "max": 39,
+              "detail": "+6.79%"
+            },
+            "analyst": {
+              "score": 5,
+              "max": 16,
+              "detail": "Hold"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "CCL",
+          "name": "Carnival Corporation Ltd",
+          "dp": 7.2938,
+          "c": 31.48,
+          "etf": "XLY",
+          "sectorName": "Consumer Discretionary",
+          "marketCap": 39450.86097133682,
+          "score": 70,
+          "signals": {
+            "beatMag": {
+              "score": 13,
+              "max": 28,
+              "detail": "9.0%"
+            },
+            "beatStreak": {
+              "score": 17,
+              "max": 17,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 29,
+              "max": 39,
+              "detail": "+7.29%"
+            },
+            "analyst": {
+              "score": 11,
+              "max": 16,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "EXPE",
+          "name": "Expedia Group, Inc.",
+          "dp": 1.5578,
+          "c": 237.3,
+          "etf": "XLY",
+          "sectorName": "Consumer Discretionary",
+          "marketCap": 27705.966359191836,
+          "score": 68,
+          "signals": {
+            "beatMag": {
+              "score": 28,
+              "max": 28,
+              "detail": "15.7%"
+            },
+            "beatStreak": {
+              "score": 17,
+              "max": 17,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 18,
+              "max": 39,
+              "detail": "+1.56%"
+            },
+            "analyst": {
+              "score": 5,
+              "max": 16,
+              "detail": "Hold"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "GRMN",
+          "name": "Garmin Ltd.",
+          "dp": 1.2044,
+          "c": 276.45,
+          "etf": "XLY",
+          "sectorName": "Consumer Discretionary",
+          "marketCap": 52636.64574843923,
+          "score": 63,
+          "signals": {
+            "beatMag": {
+              "score": 28,
+              "max": 28,
+              "detail": "15.4%"
+            },
+            "beatStreak": {
+              "score": 17,
+              "max": 17,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 18,
+              "max": 39,
+              "detail": "+1.20%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 16,
+              "detail": "Sell"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "RCL",
+          "name": "Royal Caribbean Cruises Ltd.",
+          "dp": 6.6237,
+          "c": 327.42,
+          "etf": "XLY",
+          "sectorName": "Consumer Discretionary",
+          "marketCap": 82134.98208868691,
+          "score": 57,
+          "signals": {
+            "beatMag": {
+              "score": 6,
+              "max": 28,
+              "detail": "4.4%"
+            },
+            "beatStreak": {
+              "score": 11,
+              "max": 17,
+              "detail": "3Q"
+            },
+            "momentum": {
+              "score": 29,
+              "max": 39,
+              "detail": "+6.62%"
+            },
+            "analyst": {
+              "score": 11,
+              "max": 16,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        }
+      ]
     },
     "XLB": {
       "name": "Materials",
       "scanned": 29,
-      "afterFilter": 0,
-      "top": []
+      "afterFilter": 19,
+      "top": [
+        {
+          "sym": "SHW",
+          "name": "Sherwin-Williams Co",
+          "dp": 1.5067,
+          "c": 341.57,
+          "etf": "XLB",
+          "sectorName": "Materials",
+          "marketCap": 81294.3897729288,
+          "score": 20,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 19,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 12,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 20,
+              "max": 44,
+              "detail": "+1.51%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 25,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "NEM",
+          "name": "Newmont Corporation",
+          "dp": 1.4803,
+          "c": 106.26,
+          "etf": "XLB",
+          "sectorName": "Materials",
+          "marketCap": 108813.92452341366,
+          "score": 20,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 19,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 12,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 20,
+              "max": 44,
+              "detail": "+1.48%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 25,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "ECL",
+          "name": "Ecolab Inc.",
+          "dp": 1.091,
+          "c": 302.06,
+          "etf": "XLB",
+          "sectorName": "Materials",
+          "marketCap": 83803.77449290718,
+          "score": 20,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 19,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 12,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 20,
+              "max": 44,
+              "detail": "+1.09%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 25,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "NUE",
+          "name": "Nucor Corporation",
+          "dp": 4.0318,
+          "c": 263.96,
+          "etf": "XLB",
+          "sectorName": "Materials",
+          "marketCap": 57075.084627728516,
+          "score": 20,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 19,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 12,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 20,
+              "max": 44,
+              "detail": "+4.03%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 25,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "MLM",
+          "name": "Martin Marietta Materials, Inc.",
+          "dp": 2.3491,
+          "c": 549.85,
+          "etf": "XLB",
+          "sectorName": "Materials",
+          "marketCap": 38206.98497805249,
+          "score": 20,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 19,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 12,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 20,
+              "max": 44,
+              "detail": "+2.35%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 25,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        }
+      ]
     },
     "XLRE": {
       "name": "Real Estate",
       "scanned": 30,
-      "afterFilter": 19,
+      "afterFilter": 12,
       "top": [
         {
-          "sym": "PLD",
-          "name": "Prologis, Inc.",
-          "dp": 2.2839,
-          "c": 128.53,
+          "sym": "WY",
+          "name": "Weyerhaeuser Company",
+          "dp": 0.1045,
+          "c": 19.15,
           "etf": "XLRE",
           "sectorName": "Real Estate",
-          "marketCap": 121837.54969072127,
-          "score": 71,
+          "marketCap": 14659,
+          "score": 64,
           "signals": {
             "beatMag": {
               "score": 15,
               "max": 15,
-              "detail": "25.0%"
+              "detail": "51.8%"
             },
             "beatStreak": {
               "score": 15,
@@ -819,9 +1377,9 @@
               "detail": "4Q"
             },
             "momentum": {
-              "score": 14,
+              "score": 7,
               "max": 31,
-              "detail": "+2.28%"
+              "detail": "+0.10%"
             },
             "analyst": {
               "score": 27,
@@ -838,11 +1396,11 @@
         {
           "sym": "FRT",
           "name": "Federal Realty Investment Trust",
-          "dp": 0.1485,
-          "c": 107.92,
+          "dp": 0.6335,
+          "c": 109.61,
           "etf": "XLRE",
           "sectorName": "Real Estate",
-          "marketCap": 9326.409156504986,
+          "marketCap": 9426.804934649961,
           "score": 64,
           "signals": {
             "beatMag": {
@@ -858,7 +1416,7 @@
             "momentum": {
               "score": 7,
               "max": 31,
-              "detail": "+0.15%"
+              "detail": "+0.63%"
             },
             "analyst": {
               "score": 27,
@@ -873,19 +1431,19 @@
           }
         },
         {
-          "sym": "IRM",
-          "name": "Iron Mountain Inc",
-          "dp": 2.4348,
-          "c": 112.33,
+          "sym": "KIM",
+          "name": "Kimco Realty Corp",
+          "dp": 0.9788,
+          "c": 24.76,
           "etf": "XLRE",
           "sectorName": "Real Estate",
-          "marketCap": 32660.451866729112,
-          "score": 63,
+          "marketCap": 16293.291516557338,
+          "score": 49,
           "signals": {
             "beatMag": {
-              "score": 7,
+              "score": 15,
               "max": 15,
-              "detail": "7.1%"
+              "detail": "36.0%"
             },
             "beatStreak": {
               "score": 15,
@@ -893,14 +1451,14 @@
               "detail": "4Q"
             },
             "momentum": {
-              "score": 14,
+              "score": 7,
               "max": 31,
-              "detail": "+2.43%"
+              "detail": "+0.98%"
             },
             "analyst": {
-              "score": 27,
+              "score": 12,
               "max": 39,
-              "detail": "Buy"
+              "detail": "Hold"
             },
             "target": {
               "score": 0,
@@ -910,19 +1468,56 @@
           }
         },
         {
-          "sym": "VTR",
-          "name": "Ventas, Inc.",
-          "dp": 1.3022,
-          "c": 89.46,
+          "sym": "BXP",
+          "name": "BXP, Inc.",
+          "dp": 0.0318,
+          "c": 62.85,
           "etf": "XLRE",
           "sectorName": "Real Estate",
-          "marketCap": 44843.94,
-          "score": 52,
+          "marketCap": 10034.784660352998,
+          "score": 37,
           "signals": {
             "beatMag": {
-              "score": 11,
+              "score": 15,
               "max": 15,
-              "detail": "12.5%"
+              "detail": "54.0%"
+            },
+            "beatStreak": {
+              "score": 15,
+              "max": 15,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 7,
+              "max": 31,
+              "detail": "+0.03%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 39,
+              "detail": "Sell"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "REG",
+          "name": "Regency Centers Corp",
+          "dp": 0.3287,
+          "c": 73.25,
+          "etf": "XLRE",
+          "sectorName": "Real Estate",
+          "marketCap": 13369.961652197775,
+          "score": 34,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 15,
+              "detail": "-2.3%"
             },
             "beatStreak": {
               "score": 0,
@@ -930,46 +1525,9 @@
               "detail": "0Q"
             },
             "momentum": {
-              "score": 14,
+              "score": 7,
               "max": 31,
-              "detail": "+1.30%"
-            },
-            "analyst": {
-              "score": 27,
-              "max": 39,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "EQIX",
-          "name": "Equinix, Inc.",
-          "dp": 1.859,
-          "c": 1053.63,
-          "etf": "XLRE",
-          "sectorName": "Real Estate",
-          "marketCap": 102393.51684871376,
-          "score": 50,
-          "signals": {
-            "beatMag": {
-              "score": 3,
-              "max": 15,
-              "detail": "0.3%"
-            },
-            "beatStreak": {
-              "score": 6,
-              "max": 15,
-              "detail": "2Q"
-            },
-            "momentum": {
-              "score": 14,
-              "max": 31,
-              "detail": "+1.86%"
+              "detail": "+0.33%"
             },
             "analyst": {
               "score": 27,
@@ -993,12 +1551,12 @@
         {
           "sym": "CEG",
           "name": "Constellation Energy Corp",
-          "dp": 5.5357,
-          "c": 265.95,
+          "dp": 2.2945,
+          "c": 274.18,
           "etf": "XLU",
           "sectorName": "Utilities",
-          "marketCap": 88605.33903150074,
-          "score": 78,
+          "marketCap": 94241.62357257276,
+          "score": 72,
           "signals": {
             "beatMag": {
               "score": 10,
@@ -1011,9 +1569,9 @@
               "detail": "4Q"
             },
             "momentum": {
-              "score": 16,
+              "score": 10,
               "max": 21,
-              "detail": "+5.54%"
+              "detail": "+2.29%"
             },
             "analyst": {
               "score": 30,
@@ -1030,12 +1588,12 @@
         {
           "sym": "NEE",
           "name": "NextEra Energy, Inc.",
-          "dp": 0.874,
-          "c": 80.79,
+          "dp": 1.1804,
+          "c": 82.29,
           "etf": "XLU",
           "sectorName": "Utilities",
-          "marketCap": 167973.22371537387,
-          "score": 64,
+          "marketCap": 170573.88171425034,
+          "score": 69,
           "signals": {
             "beatMag": {
               "score": 7,
@@ -1048,83 +1606,9 @@
               "detail": "4Q"
             },
             "momentum": {
-              "score": 5,
-              "max": 21,
-              "detail": "+0.87%"
-            },
-            "analyst": {
-              "score": 30,
-              "max": 43,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "SRE",
-          "name": "Sempra",
-          "dp": 1.2665,
-          "c": 78.36,
-          "etf": "XLU",
-          "sectorName": "Utilities",
-          "marketCap": 50598.812027282984,
-          "score": 56,
-          "signals": {
-            "beatMag": {
-              "score": 7,
-              "max": 14,
-              "detail": "7.2%"
-            },
-            "beatStreak": {
-              "score": 9,
-              "max": 22,
-              "detail": "2Q"
-            },
-            "momentum": {
               "score": 10,
               "max": 21,
-              "detail": "+1.27%"
-            },
-            "analyst": {
-              "score": 30,
-              "max": 43,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "DTE",
-          "name": "DTE Energy Company",
-          "dp": 1.0741,
-          "c": 133.62,
-          "etf": "XLU",
-          "sectorName": "Utilities",
-          "marketCap": 27519.157183677497,
-          "score": 56,
-          "signals": {
-            "beatMag": {
-              "score": 7,
-              "max": 14,
-              "detail": "5.3%"
-            },
-            "beatStreak": {
-              "score": 9,
-              "max": 22,
-              "detail": "2Q"
-            },
-            "momentum": {
-              "score": 10,
-              "max": 21,
-              "detail": "+1.07%"
+              "detail": "+1.18%"
             },
             "analyst": {
               "score": 30,
@@ -1141,11 +1625,11 @@
         {
           "sym": "DUK",
           "name": "Duke Energy Corp",
-          "dp": 0.5165,
-          "c": 124.56,
+          "dp": 0.3193,
+          "c": 125.68,
           "etf": "XLU",
           "sectorName": "Utilities",
-          "marketCap": 96621.45367548292,
+          "marketCap": 97681.85600799743,
           "score": 53,
           "signals": {
             "beatMag": {
@@ -1161,7 +1645,81 @@
             "momentum": {
               "score": 5,
               "max": 21,
-              "detail": "+0.52%"
+              "detail": "+0.32%"
+            },
+            "analyst": {
+              "score": 30,
+              "max": 43,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "AEE",
+          "name": "Ameren Corporation",
+          "dp": 0.2529,
+          "c": 107.03,
+          "etf": "XLU",
+          "sectorName": "Utilities",
+          "marketCap": 29565.84741342683,
+          "score": 53,
+          "signals": {
+            "beatMag": {
+              "score": 3,
+              "max": 14,
+              "detail": "3.7%"
+            },
+            "beatStreak": {
+              "score": 15,
+              "max": 22,
+              "detail": "3Q"
+            },
+            "momentum": {
+              "score": 5,
+              "max": 21,
+              "detail": "+0.25%"
+            },
+            "analyst": {
+              "score": 30,
+              "max": 43,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "XEL",
+          "name": "Xcel Energy Inc",
+          "dp": 0.5415,
+          "c": 77.98,
+          "etf": "XLU",
+          "sectorName": "Utilities",
+          "marketCap": 51234.42,
+          "score": 51,
+          "signals": {
+            "beatMag": {
+              "score": 7,
+              "max": 14,
+              "detail": "6.1%"
+            },
+            "beatStreak": {
+              "score": 9,
+              "max": 22,
+              "detail": "2Q"
+            },
+            "momentum": {
+              "score": 5,
+              "max": 21,
+              "detail": "+0.54%"
             },
             "analyst": {
               "score": 30,
@@ -1180,8 +1738,194 @@
     "XLC": {
       "name": "Communication Services",
       "scanned": 23,
-      "afterFilter": 0,
-      "top": []
+      "afterFilter": 15,
+      "top": [
+        {
+          "sym": "PARA",
+          "name": "Parabolic Technologies, Inc.",
+          "dp": 38.3234,
+          "c": 2.31,
+          "etf": "XLC",
+          "sectorName": "Communication Services",
+          "marketCap": 1.4671701499999998,
+          "score": 33,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 33,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 33,
+              "max": 33,
+              "detail": "+38.32%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 17,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "CHTR",
+          "name": "Charter Communications, Inc.",
+          "dp": 6.7691,
+          "c": 184.86,
+          "etf": "XLC",
+          "sectorName": "Communication Services",
+          "marketCap": 22327.77540598875,
+          "score": 24,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 33,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 24,
+              "max": 33,
+              "detail": "+6.77%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 17,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "META",
+          "name": "Meta Platforms, Inc.",
+          "dp": 1.57,
+          "c": 714.85,
+          "etf": "XLC",
+          "sectorName": "Communication Services",
+          "marketCap": 1799082.382512485,
+          "score": 15,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 33,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 15,
+              "max": 33,
+              "detail": "+1.57%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 17,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "GOOGL",
+          "name": "Alphabet Inc.",
+          "dp": 1.0181,
+          "c": 282.77,
+          "etf": "XLC",
+          "sectorName": "Communication Services",
+          "marketCap": 3441336.48,
+          "score": 15,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 33,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 15,
+              "max": 33,
+              "detail": "+1.02%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 17,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "GOOG",
+          "name": "Alphabet Inc.",
+          "dp": 1.1152,
+          "c": 278.36,
+          "etf": "XLC",
+          "sectorName": "Communication Services",
+          "marketCap": 3441336.48,
+          "score": 15,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 33,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 15,
+              "max": 33,
+              "detail": "+1.12%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 17,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        }
+      ]
     }
   }
 }
