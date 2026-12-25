@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T19:09:24.403Z",
+  "generatedAt": "2026-12-25T19:32:04.003Z",
   "disclaimer": "These are momentum SIGNAL RANKINGS based on historical patterns, not predictions of future performance. For educational purposes only. Not financial advice.",
   "universeSize": 367,
-  "afterPreFilter": 108,
+  "afterPreFilter": 107,
   "sectors": [
     {
       "etf": "XLC",
@@ -210,6 +210,43 @@
       "marketCap": 8402.319824
     },
     {
+      "sym": "CBRE",
+      "name": "CBRE Group, Inc.",
+      "dp": 1.51,
+      "c": 139.83,
+      "etf": "XLRE",
+      "sectorName": "Real Estate",
+      "score": 67,
+      "signals": {
+        "beatMag": {
+          "score": 11,
+          "max": 15,
+          "detail": "11.1%"
+        },
+        "beatStreak": {
+          "score": 15,
+          "max": 15,
+          "detail": "4Q"
+        },
+        "momentum": {
+          "score": 14,
+          "max": 31,
+          "detail": "+1.51%"
+        },
+        "analyst": {
+          "score": 27,
+          "max": 39,
+          "detail": "Buy"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 39699.034615
+    },
+    {
       "sym": "IT",
       "name": "Gartner, Inc.",
       "dp": 2.3123,
@@ -282,43 +319,6 @@
         }
       },
       "marketCap": 146508.479488
-    },
-    {
-      "sym": "GRMN",
-      "name": "Garmin Ltd.",
-      "dp": 1.5174,
-      "c": 285.67,
-      "etf": "XLY",
-      "sectorName": "Consumer Discretionary",
-      "score": 63,
-      "signals": {
-        "beatMag": {
-          "score": 28,
-          "max": 28,
-          "detail": "15.4%"
-        },
-        "beatStreak": {
-          "score": 17,
-          "max": 17,
-          "detail": "4Q"
-        },
-        "momentum": {
-          "score": 18,
-          "max": 39,
-          "detail": "+1.52%"
-        },
-        "analyst": {
-          "score": 0,
-          "max": 16,
-          "detail": "Sell"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 54224.455468
     },
     {
       "sym": "IP",
