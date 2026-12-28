@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:08:25.409Z",
+  "generatedAt": "2026-12-28T23:37:09.139Z",
   "sectors": {
     "XLK": {
       "name": "Information Technology",
@@ -409,6 +409,43 @@
       "afterFilter": 22,
       "top": [
         {
+          "sym": "PWR",
+          "name": "Quanta Services Inc",
+          "dp": 0.1932,
+          "c": 669.14,
+          "etf": "XLI",
+          "sectorName": "Industrials",
+          "marketCap": 100629.723791,
+          "score": 66,
+          "signals": {
+            "beatMag": {
+              "score": 24,
+              "max": 24,
+              "detail": "19.7%"
+            },
+            "beatStreak": {
+              "score": 18,
+              "max": 18,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 8,
+              "max": 35,
+              "detail": "+0.19%"
+            },
+            "analyst": {
+              "score": 16,
+              "max": 23,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
           "sym": "FDX",
           "name": "FedEx Corp",
           "dp": 1.4318,
@@ -555,43 +592,6 @@
               "detail": "No data"
             }
           }
-        },
-        {
-          "sym": "ROK",
-          "name": "Rockwell Automation, Inc.",
-          "dp": 0.1509,
-          "c": 404.94,
-          "etf": "XLI",
-          "sectorName": "Industrials",
-          "marketCap": 44376.289534,
-          "score": 44,
-          "signals": {
-            "beatMag": {
-              "score": 11,
-              "max": 24,
-              "detail": "7.5%"
-            },
-            "beatStreak": {
-              "score": 18,
-              "max": 18,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 8,
-              "max": 35,
-              "detail": "+0.15%"
-            },
-            "analyst": {
-              "score": 7,
-              "max": 23,
-              "detail": "Hold"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
         }
       ]
     },
@@ -675,43 +675,6 @@
           }
         },
         {
-          "sym": "MCD",
-          "name": "McDonald's Corp",
-          "dp": 0.2717,
-          "c": 287.81,
-          "etf": "XLY",
-          "sectorName": "Consumer Discretionary",
-          "marketCap": 202581.389904,
-          "score": 43,
-          "signals": {
-            "beatMag": {
-              "score": 6,
-              "max": 28,
-              "detail": "2.2%"
-            },
-            "beatStreak": {
-              "score": 17,
-              "max": 17,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 9,
-              "max": 39,
-              "detail": "+0.27%"
-            },
-            "analyst": {
-              "score": 11,
-              "max": 16,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
           "sym": "LOW",
           "name": "Lowe's Companies, Inc.",
           "dp": 0.1504,
@@ -735,6 +698,43 @@
               "score": 9,
               "max": 39,
               "detail": "+0.15%"
+            },
+            "analyst": {
+              "score": 11,
+              "max": 16,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "MCD",
+          "name": "McDonald's Corp",
+          "dp": 0.2717,
+          "c": 287.81,
+          "etf": "XLY",
+          "sectorName": "Consumer Discretionary",
+          "marketCap": 202581.389904,
+          "score": 43,
+          "signals": {
+            "beatMag": {
+              "score": 6,
+              "max": 28,
+              "detail": "2.2%"
+            },
+            "beatStreak": {
+              "score": 17,
+              "max": 17,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 9,
+              "max": 39,
+              "detail": "+0.27%"
             },
             "analyst": {
               "score": 11,
