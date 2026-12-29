@@ -1,90 +1,16 @@
 {
-  "generatedAt": "2026-12-29T20:35:12.973Z",
+  "generatedAt": "2026-12-29T21:02:05.149Z",
   "sectors": {
     "XLK": {
       "name": "Information Technology",
       "scanned": 39,
-      "afterFilter": 9,
+      "afterFilter": 10,
       "top": [
-        {
-          "sym": "IT",
-          "name": "Gartner, Inc.",
-          "dp": 0.7902,
-          "c": 176.02,
-          "etf": "XLK",
-          "sectorName": "Information Technology",
-          "marketCap": 11055.006979,
-          "score": 56,
-          "signals": {
-            "beatMag": {
-              "score": 28,
-              "max": 39,
-              "detail": "13.9%"
-            },
-            "beatStreak": {
-              "score": 17,
-              "max": 17,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 9,
-              "max": 39,
-              "detail": "+0.79%"
-            },
-            "analyst": {
-              "score": 2,
-              "max": 5,
-              "detail": "Hold"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "CTSH",
-          "name": "Cognizant Technology Solutions Corporation",
-          "dp": 0.4586,
-          "c": 61.34,
-          "etf": "XLK",
-          "sectorName": "Information Technology",
-          "marketCap": 27107.924761,
-          "score": 20,
-          "signals": {
-            "beatMag": {
-              "score": 9,
-              "max": 39,
-              "detail": "0.1%"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 17,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 9,
-              "max": 39,
-              "detail": "+0.46%"
-            },
-            "analyst": {
-              "score": 2,
-              "max": 5,
-              "detail": "Hold"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
         {
           "sym": "CSCO",
           "name": "CSCO",
-          "dp": 2.3071,
-          "c": 135.25,
+          "dp": 2.0802,
+          "c": 134.95,
           "etf": "XLK",
           "sectorName": "Information Technology",
           "marketCap": null,
@@ -103,7 +29,7 @@
             "momentum": {
               "score": 18,
               "max": 39,
-              "detail": "+2.31%"
+              "detail": "+2.08%"
             },
             "analyst": {
               "score": 0,
@@ -120,8 +46,8 @@
         {
           "sym": "ACN",
           "name": "ACN",
-          "dp": 1.2664,
-          "c": 230.3,
+          "dp": 1.4467,
+          "c": 230.71,
           "etf": "XLK",
           "sectorName": "Information Technology",
           "marketCap": null,
@@ -140,7 +66,7 @@
             "momentum": {
               "score": 18,
               "max": 39,
-              "detail": "+1.27%"
+              "detail": "+1.45%"
             },
             "analyst": {
               "score": 0,
@@ -157,8 +83,8 @@
         {
           "sym": "FTNT",
           "name": "FTNT",
-          "dp": 2.362,
-          "c": 207.58,
+          "dp": 2.5741,
+          "c": 208.01,
           "etf": "XLK",
           "sectorName": "Information Technology",
           "marketCap": null,
@@ -177,12 +103,86 @@
             "momentum": {
               "score": 18,
               "max": 39,
-              "detail": "+2.36%"
+              "detail": "+2.57%"
             },
             "analyst": {
               "score": 0,
               "max": 5,
               "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "IT",
+          "name": "IT",
+          "dp": 1.2998,
+          "c": 176.91,
+          "etf": "XLK",
+          "sectorName": "Information Technology",
+          "marketCap": null,
+          "score": 18,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 39,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 18,
+              "max": 39,
+              "detail": "+1.30%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 5,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "TYL",
+          "name": "Tyler Technologies, Inc.",
+          "dp": 0.7352,
+          "c": 415.19,
+          "etf": "XLK",
+          "sectorName": "Information Technology",
+          "marketCap": 16271.585729,
+          "score": 16,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 39,
+              "detail": "-0.6%"
+            },
+            "beatStreak": {
+              "score": 3,
+              "max": 17,
+              "detail": "1Q"
+            },
+            "momentum": {
+              "score": 9,
+              "max": 39,
+              "detail": "+0.74%"
+            },
+            "analyst": {
+              "score": 4,
+              "max": 5,
+              "detail": "Buy"
             },
             "target": {
               "score": 0,
@@ -196,13 +196,13 @@
     "XLF": {
       "name": "Financials",
       "scanned": 40,
-      "afterFilter": 11,
+      "afterFilter": 8,
       "top": [
         {
           "sym": "PNC",
           "name": "The PNC Financial Services Group, Inc.",
-          "dp": 0.1969,
-          "c": 203.53,
+          "dp": 0.0837,
+          "c": 203.3,
           "etf": "XLF",
           "sectorName": "Financials",
           "marketCap": 80545.937073,
@@ -221,7 +221,7 @@
             "momentum": {
               "score": 9,
               "max": 37,
-              "detail": "+0.20%"
+              "detail": "+0.08%"
             },
             "analyst": {
               "score": 13,
@@ -238,8 +238,8 @@
         {
           "sym": "ICE",
           "name": "Intercontinental Exchange, Inc.",
-          "dp": 0.1593,
-          "c": 182.33,
+          "dp": 0.1428,
+          "c": 182.3,
           "etf": "XLF",
           "sectorName": "Financials",
           "marketCap": 101645.179338,
@@ -258,7 +258,7 @@
             "momentum": {
               "score": 9,
               "max": 37,
-              "detail": "+0.16%"
+              "detail": "+0.14%"
             },
             "analyst": {
               "score": 13,
@@ -275,8 +275,8 @@
         {
           "sym": "CB",
           "name": "Chubb Limited",
-          "dp": 0.4508,
-          "c": 365.43,
+          "dp": 0.3601,
+          "c": 365.1,
           "etf": "XLF",
           "sectorName": "Financials",
           "marketCap": 138687.120792,
@@ -295,7 +295,7 @@
             "momentum": {
               "score": 9,
               "max": 37,
-              "detail": "+0.45%"
+              "detail": "+0.36%"
             },
             "analyst": {
               "score": 0,
@@ -312,8 +312,8 @@
         {
           "sym": "CME",
           "name": "CME Group Inc.",
-          "dp": 0.6214,
-          "c": 323.86,
+          "dp": 0.5592,
+          "c": 323.66,
           "etf": "XLF",
           "sectorName": "Financials",
           "marketCap": 115240.39333,
@@ -332,7 +332,7 @@
             "momentum": {
               "score": 9,
               "max": 37,
-              "detail": "+0.62%"
+              "detail": "+0.56%"
             },
             "analyst": {
               "score": 13,
@@ -347,19 +347,19 @@
           }
         },
         {
-          "sym": "JPM",
-          "name": "JPMorgan Chase & Co.",
-          "dp": 0.0161,
-          "c": 311.47,
+          "sym": "MA",
+          "name": "Mastercard Incorporated",
+          "dp": 0.1716,
+          "c": 683.18,
           "etf": "XLF",
           "sectorName": "Financials",
-          "marketCap": 827222.396362,
+          "marketCap": 597182.502788,
           "score": 28,
           "signals": {
             "beatMag": {
               "score": 6,
               "max": 25,
-              "detail": "2.2%"
+              "detail": "3.2%"
             },
             "beatStreak": {
               "score": 0,
@@ -369,7 +369,7 @@
             "momentum": {
               "score": 9,
               "max": 37,
-              "detail": "+0.02%"
+              "detail": "+0.17%"
             },
             "analyst": {
               "score": 13,
@@ -406,13 +406,13 @@
     "XLI": {
       "name": "Industrials",
       "scanned": 40,
-      "afterFilter": 17,
+      "afterFilter": 10,
       "top": [
         {
           "sym": "PWR",
           "name": "Quanta Services Inc",
-          "dp": 0.2346,
-          "c": 670.71,
+          "dp": 0.0105,
+          "c": 669.21,
           "etf": "XLI",
           "sectorName": "Industrials",
           "marketCap": 100629.723791,
@@ -431,7 +431,7 @@
             "momentum": {
               "score": 8,
               "max": 35,
-              "detail": "+0.23%"
+              "detail": "+0.01%"
             },
             "analyst": {
               "score": 16,
@@ -448,8 +448,8 @@
         {
           "sym": "NOC",
           "name": "Northrop Grumman Corp",
-          "dp": 0.4808,
-          "c": 583.05,
+          "dp": 0.4291,
+          "c": 582.75,
           "etf": "XLI",
           "sectorName": "Industrials",
           "marketCap": 82715.623569,
@@ -468,7 +468,7 @@
             "momentum": {
               "score": 8,
               "max": 35,
-              "detail": "+0.48%"
+              "detail": "+0.43%"
             },
             "analyst": {
               "score": 16,
@@ -483,56 +483,19 @@
           }
         },
         {
-          "sym": "PH",
-          "name": "Parker-hannifin Corp",
-          "dp": 0.2254,
-          "c": 960.33,
+          "sym": "LHX",
+          "name": "L3Harris Technologies, Inc.",
+          "dp": 0.1939,
+          "c": 273.84,
           "etf": "XLI",
           "sectorName": "Industrials",
-          "marketCap": 120510.707688,
-          "score": 48,
-          "signals": {
-            "beatMag": {
-              "score": 6,
-              "max": 24,
-              "detail": "4.8%"
-            },
-            "beatStreak": {
-              "score": 18,
-              "max": 18,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 8,
-              "max": 35,
-              "detail": "+0.23%"
-            },
-            "analyst": {
-              "score": 16,
-              "max": 23,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "NSC",
-          "name": "Norfolk Southern Corp",
-          "dp": 0.263,
-          "c": 335.51,
-          "etf": "XLI",
-          "sectorName": "Industrials",
-          "marketCap": 74673.819324,
-          "score": 44,
+          "marketCap": 51158.650394,
+          "score": 53,
           "signals": {
             "beatMag": {
               "score": 11,
               "max": 24,
-              "detail": "7.1%"
+              "detail": "7.3%"
             },
             "beatStreak": {
               "score": 18,
@@ -542,12 +505,12 @@
             "momentum": {
               "score": 8,
               "max": 35,
-              "detail": "+0.26%"
+              "detail": "+0.19%"
             },
             "analyst": {
-              "score": 7,
+              "score": 16,
               "max": 23,
-              "detail": "Hold"
+              "detail": "Buy"
             },
             "target": {
               "score": 0,
@@ -557,19 +520,19 @@
           }
         },
         {
-          "sym": "GD",
-          "name": "General Dynamics Corporation",
-          "dp": 0.0683,
-          "c": 380.87,
+          "sym": "CTAS",
+          "name": "Cintas Corporation",
+          "dp": 1.0109,
+          "c": 231.82,
           "etf": "XLI",
           "sectorName": "Industrials",
-          "marketCap": 103041.712554,
-          "score": 42,
+          "marketCap": 90691.900937,
+          "score": 50,
           "signals": {
             "beatMag": {
               "score": 6,
               "max": 24,
-              "detail": "4.1%"
+              "detail": "0.7%"
             },
             "beatStreak": {
               "score": 12,
@@ -577,9 +540,46 @@
               "detail": "3Q"
             },
             "momentum": {
+              "score": 16,
+              "max": 35,
+              "detail": "+1.01%"
+            },
+            "analyst": {
+              "score": 16,
+              "max": 23,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "RSG",
+          "name": "Republic Services, Inc.",
+          "dp": 0.4107,
+          "c": 251.84,
+          "etf": "XLI",
+          "sectorName": "Industrials",
+          "marketCap": 75684.675002,
+          "score": 30,
+          "signals": {
+            "beatMag": {
+              "score": 6,
+              "max": 24,
+              "detail": "2.7%"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 18,
+              "detail": "0Q"
+            },
+            "momentum": {
               "score": 8,
               "max": 35,
-              "detail": "+0.07%"
+              "detail": "+0.41%"
             },
             "analyst": {
               "score": 16,
@@ -598,13 +598,50 @@
     "XLY": {
       "name": "Consumer Discretionary",
       "scanned": 40,
-      "afterFilter": 11,
+      "afterFilter": 18,
       "top": [
+        {
+          "sym": "TPR",
+          "name": "Tapestry, Inc.",
+          "dp": 2.2929,
+          "c": 133.84,
+          "etf": "XLY",
+          "sectorName": "Consumer Discretionary",
+          "marketCap": 25521.596214,
+          "score": 74,
+          "signals": {
+            "beatMag": {
+              "score": 28,
+              "max": 28,
+              "detail": "15.7%"
+            },
+            "beatStreak": {
+              "score": 17,
+              "max": 17,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 18,
+              "max": 39,
+              "detail": "+2.29%"
+            },
+            "analyst": {
+              "score": 11,
+              "max": 16,
+              "detail": "Buy"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
         {
           "sym": "EBAY",
           "name": "eBay Inc.",
-          "dp": 1.026,
-          "c": 98.47,
+          "dp": 1.4261,
+          "c": 98.86,
           "etf": "XLY",
           "sectorName": "Consumer Discretionary",
           "marketCap": 43259.060402,
@@ -623,7 +660,7 @@
             "momentum": {
               "score": 18,
               "max": 39,
-              "detail": "+1.03%"
+              "detail": "+1.43%"
             },
             "analyst": {
               "score": 5,
@@ -638,34 +675,71 @@
           }
         },
         {
-          "sym": "SBUX",
-          "name": "Starbucks Corporation",
-          "dp": 0.0927,
-          "c": 107.99,
+          "sym": "BBY",
+          "name": "Best Buy Co Inc",
+          "dp": 0.1474,
+          "c": 95.12,
           "etf": "XLY",
           "sectorName": "Consumer Discretionary",
-          "marketCap": 121603.067571,
-          "score": 45,
+          "marketCap": 19333.491949,
+          "score": 44,
           "signals": {
             "beatMag": {
-              "score": 20,
+              "score": 13,
               "max": 28,
-              "detail": "10.9%"
+              "detail": "5.4%"
             },
             "beatStreak": {
-              "score": 11,
+              "score": 17,
               "max": 17,
-              "detail": "3Q"
+              "detail": "4Q"
             },
             "momentum": {
               "score": 9,
               "max": 39,
-              "detail": "+0.09%"
+              "detail": "+0.15%"
             },
             "analyst": {
               "score": 5,
               "max": 16,
               "detail": "Hold"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "LOW",
+          "name": "Lowe's Companies, Inc.",
+          "dp": 0.1229,
+          "c": 220,
+          "etf": "XLY",
+          "sectorName": "Consumer Discretionary",
+          "marketCap": 123093.9086,
+          "score": 43,
+          "signals": {
+            "beatMag": {
+              "score": 6,
+              "max": 28,
+              "detail": "2.2%"
+            },
+            "beatStreak": {
+              "score": 17,
+              "max": 17,
+              "detail": "4Q"
+            },
+            "momentum": {
+              "score": 9,
+              "max": 39,
+              "detail": "+0.12%"
+            },
+            "analyst": {
+              "score": 11,
+              "max": 16,
+              "detail": "Buy"
             },
             "target": {
               "score": 0,
@@ -677,8 +751,8 @@
         {
           "sym": "MCD",
           "name": "McDonald's Corp",
-          "dp": 0.6324,
-          "c": 289.63,
+          "dp": 0.8096,
+          "c": 290.14,
           "etf": "XLY",
           "sectorName": "Consumer Discretionary",
           "marketCap": 202581.389904,
@@ -697,81 +771,7 @@
             "momentum": {
               "score": 9,
               "max": 39,
-              "detail": "+0.63%"
-            },
-            "analyst": {
-              "score": 11,
-              "max": 16,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "AZO",
-          "name": "AutoZone, Inc.",
-          "dp": 0.5044,
-          "c": 3070.42,
-          "etf": "XLY",
-          "sectorName": "Consumer Discretionary",
-          "marketCap": 48549.581599,
-          "score": 43,
-          "signals": {
-            "beatMag": {
-              "score": 6,
-              "max": 28,
-              "detail": "3.4%"
-            },
-            "beatStreak": {
-              "score": 17,
-              "max": 17,
-              "detail": "4Q"
-            },
-            "momentum": {
-              "score": 9,
-              "max": 39,
-              "detail": "+0.50%"
-            },
-            "analyst": {
-              "score": 11,
-              "max": 16,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "RCL",
-          "name": "Royal Caribbean Cruises Ltd.",
-          "dp": 0.4862,
-          "c": 303.8,
-          "etf": "XLY",
-          "sectorName": "Consumer Discretionary",
-          "marketCap": 82766.210575,
-          "score": 37,
-          "signals": {
-            "beatMag": {
-              "score": 6,
-              "max": 28,
-              "detail": "4.4%"
-            },
-            "beatStreak": {
-              "score": 11,
-              "max": 17,
-              "detail": "3Q"
-            },
-            "momentum": {
-              "score": 9,
-              "max": 39,
-              "detail": "+0.49%"
+              "detail": "+0.81%"
             },
             "analyst": {
               "score": 11,
