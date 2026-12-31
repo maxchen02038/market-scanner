@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:21:27.306Z",
+  "generatedAt": "2026-12-31T20:46:40.638Z",
   "disclaimer": "These are momentum SIGNAL RANKINGS based on historical patterns, not predictions of future performance. For educational purposes only. Not financial advice.",
   "universeSize": 367,
   "afterPreFilter": 108,
@@ -7,57 +7,57 @@
     {
       "etf": "XLE",
       "name": "Energy",
-      "dp": 0.1117
-    },
-    {
-      "etf": "XLB",
-      "name": "Materials",
-      "dp": -0.285
+      "dp": 0.0957
     },
     {
       "etf": "XLP",
       "name": "Consumer Staples",
-      "dp": -0.3065
+      "dp": -0.227
     },
     {
-      "etf": "XLC",
-      "name": "Communication Services",
-      "dp": -0.5852
+      "etf": "XLB",
+      "name": "Materials",
+      "dp": -0.4478
     },
     {
       "etf": "XLY",
       "name": "Consumer Discretionary",
-      "dp": -0.6288
+      "dp": -0.6543
     },
     {
       "etf": "XLV",
       "name": "Health Care",
-      "dp": -0.7471
+      "dp": -0.6586
     },
     {
-      "etf": "XLU",
-      "name": "Utilities",
-      "dp": -0.8372
+      "etf": "XLC",
+      "name": "Communication Services",
+      "dp": -0.6725
     },
     {
       "etf": "XLF",
       "name": "Financials",
-      "dp": -0.884
+      "dp": -0.866
     },
     {
-      "etf": "XLK",
-      "name": "Information Technology",
-      "dp": -1.2042
+      "etf": "XLU",
+      "name": "Utilities",
+      "dp": -0.9535
     },
     {
       "etf": "XLRE",
       "name": "Real Estate",
-      "dp": -1.287
+      "dp": -1.3096
+    },
+    {
+      "etf": "XLK",
+      "name": "Information Technology",
+      "dp": -1.3737
     },
     {
       "etf": "XLI",
       "name": "Industrials",
-      "dp": -1.5189
+      "dp": -1.5725
     }
   ],
   "topSignals": [
@@ -101,8 +101,8 @@
     {
       "sym": "HAS",
       "name": "Hasbro, Inc",
-      "dp": 1.6747,
-      "c": 105.64,
+      "dp": 2.0789,
+      "c": 106.06,
       "etf": "XLY",
       "sectorName": "Consumer Discretionary",
       "score": 74,
@@ -120,7 +120,7 @@
         "momentum": {
           "score": 18,
           "max": 39,
-          "detail": "+1.67%"
+          "detail": "+2.08%"
         },
         "analyst": {
           "score": 11,
@@ -138,8 +138,8 @@
     {
       "sym": "NEM",
       "name": "Newmont Corporation",
-      "dp": 1.6799,
-      "c": 106.53,
+      "dp": 1.4603,
+      "c": 106.3,
       "etf": "XLB",
       "sectorName": "Materials",
       "score": 69,
@@ -157,7 +157,7 @@
         "momentum": {
           "score": 20,
           "max": 44,
-          "detail": "+1.68%"
+          "detail": "+1.46%"
         },
         "analyst": {
           "score": 18,
@@ -173,50 +173,13 @@
       "marketCap": 110538.987506
     },
     {
-      "sym": "TPR",
-      "name": "Tapestry, Inc.",
-      "dp": 0.0529,
-      "c": 132.48,
-      "etf": "XLY",
-      "sectorName": "Consumer Discretionary",
-      "score": 65,
-      "signals": {
-        "beatMag": {
-          "score": 28,
-          "max": 28,
-          "detail": "15.7%"
-        },
-        "beatStreak": {
-          "score": 17,
-          "max": 17,
-          "detail": "4Q"
-        },
-        "momentum": {
-          "score": 9,
-          "max": 39,
-          "detail": "+0.05%"
-        },
-        "analyst": {
-          "score": 11,
-          "max": 16,
-          "detail": "Buy"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 26299.802852
-    },
-    {
       "sym": "CRM",
       "name": "Salesforce, Inc.",
-      "dp": -0.3334,
-      "c": 152.44,
+      "dp": 0.0131,
+      "c": 152.97,
       "etf": "XLK",
       "sectorName": "Information Technology",
-      "score": 60,
+      "score": 69,
       "signals": {
         "beatMag": {
           "score": 39,
@@ -229,9 +192,9 @@
           "detail": "4Q"
         },
         "momentum": {
-          "score": 0,
+          "score": 9,
           "max": 39,
-          "detail": "-0.33%"
+          "detail": "+0.01%"
         },
         "analyst": {
           "score": 4,
@@ -247,13 +210,50 @@
       "marketCap": 124406.834656
     },
     {
+      "sym": "FMC",
+      "name": "FMC Corp",
+      "dp": 5.0633,
+      "c": 3.32,
+      "etf": "XLB",
+      "sectorName": "Materials",
+      "score": 60,
+      "signals": {
+        "beatMag": {
+          "score": 19,
+          "max": 19,
+          "detail": "15.2%"
+        },
+        "beatStreak": {
+          "score": 0,
+          "max": 12,
+          "detail": "0Q"
+        },
+        "momentum": {
+          "score": 33,
+          "max": 44,
+          "detail": "+5.06%"
+        },
+        "analyst": {
+          "score": 8,
+          "max": 25,
+          "detail": "Hold"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 507.120417
+    },
+    {
       "sym": "KMX",
       "name": "Carmax Inc",
-      "dp": -0.2438,
-      "c": 57.28,
+      "dp": 0.3135,
+      "c": 57.6,
       "etf": "XLY",
       "sectorName": "Consumer Discretionary",
-      "score": 50,
+      "score": 59,
       "signals": {
         "beatMag": {
           "score": 28,
@@ -266,9 +266,9 @@
           "detail": "4Q"
         },
         "momentum": {
-          "score": 0,
+          "score": 9,
           "max": 39,
-          "detail": "-0.24%"
+          "detail": "+0.31%"
         },
         "analyst": {
           "score": 5,
@@ -284,10 +284,47 @@
       "marketCap": 8561.146029
     },
     {
+      "sym": "TPR",
+      "name": "Tapestry, Inc.",
+      "dp": -0.3852,
+      "c": 131.9,
+      "etf": "XLY",
+      "sectorName": "Consumer Discretionary",
+      "score": 56,
+      "signals": {
+        "beatMag": {
+          "score": 28,
+          "max": 28,
+          "detail": "15.7%"
+        },
+        "beatStreak": {
+          "score": 17,
+          "max": 17,
+          "detail": "4Q"
+        },
+        "momentum": {
+          "score": 0,
+          "max": 39,
+          "detail": "-0.39%"
+        },
+        "analyst": {
+          "score": 11,
+          "max": 16,
+          "detail": "Buy"
+        },
+        "target": {
+          "score": 0,
+          "max": 0,
+          "detail": "No data"
+        }
+      },
+      "marketCap": 26299.802852
+    },
+    {
       "sym": "DOW",
       "name": "Dow Inc.",
-      "dp": 0.9538,
-      "c": 26.46,
+      "dp": 0.7631,
+      "c": 26.41,
       "etf": "XLB",
       "sectorName": "Materials",
       "score": 49,
@@ -305,7 +342,7 @@
         "momentum": {
           "score": 10,
           "max": 44,
-          "detail": "+0.95%"
+          "detail": "+0.76%"
         },
         "analyst": {
           "score": 8,
@@ -321,47 +358,10 @@
       "marketCap": 19486.902365
     },
     {
-      "sym": "FMC",
-      "name": "FMC Corp",
-      "dp": 4.7468,
-      "c": 3.31,
-      "etf": "XLB",
-      "sectorName": "Materials",
-      "score": 47,
-      "signals": {
-        "beatMag": {
-          "score": 19,
-          "max": 19,
-          "detail": "15.2%"
-        },
-        "beatStreak": {
-          "score": 0,
-          "max": 12,
-          "detail": "0Q"
-        },
-        "momentum": {
-          "score": 20,
-          "max": 44,
-          "detail": "+4.75%"
-        },
-        "analyst": {
-          "score": 8,
-          "max": 25,
-          "detail": "Hold"
-        },
-        "target": {
-          "score": 0,
-          "max": 0,
-          "detail": "No data"
-        }
-      },
-      "marketCap": 507.120417
-    },
-    {
       "sym": "FTNT",
       "name": "Fortinet, Inc",
-      "dp": -0.3817,
-      "c": 214,
+      "dp": -0.1257,
+      "c": 214.55,
       "etf": "XLK",
       "sectorName": "Information Technology",
       "score": 47,
@@ -379,7 +379,7 @@
         "momentum": {
           "score": 0,
           "max": 39,
-          "detail": "-0.38%"
+          "detail": "-0.13%"
         },
         "analyst": {
           "score": 2,
@@ -397,8 +397,8 @@
     {
       "sym": "ALB",
       "name": "Albemarle Corporation",
-      "dp": 2.3756,
-      "c": 81.45,
+      "dp": 1.9482,
+      "c": 81.11,
       "etf": "XLB",
       "sectorName": "Materials",
       "score": 46,
@@ -416,7 +416,7 @@
         "momentum": {
           "score": 20,
           "max": 44,
-          "detail": "+2.38%"
+          "detail": "+1.95%"
         },
         "analyst": {
           "score": 18,
@@ -435,7 +435,7 @@
   "summary": {
     "highestScore": 93,
     "highestScoreSymbol": "FCX",
-    "avgTop10": 60,
+    "avgTop10": 62,
     "leadingSector": "Energy",
     "laggingSector": "Industrials"
   }
