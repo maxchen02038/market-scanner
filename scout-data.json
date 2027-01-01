@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-31T20:46:40.850Z",
+  "generatedAt": "2027-01-01T20:39:15.143Z",
   "sectors": {
     "XLK": {
       "name": "Information Technology",
       "scanned": 39,
-      "afterFilter": 6,
+      "afterFilter": 5,
       "top": [
         {
           "sym": "ACN",
           "name": "ACN",
-          "dp": 1.1546,
-          "c": 233.92,
+          "dp": 1.2238,
+          "c": 234.08,
           "etf": "XLK",
           "sectorName": "Information Technology",
           "marketCap": null,
@@ -29,7 +29,7 @@
             "momentum": {
               "score": 18,
               "max": 39,
-              "detail": "+1.15%"
+              "detail": "+1.22%"
             },
             "analyst": {
               "score": 0,
@@ -46,8 +46,8 @@
         {
           "sym": "ADBE",
           "name": "ADBE",
-          "dp": 0.4311,
-          "c": 202.66,
+          "dp": 0.223,
+          "c": 202.24,
           "etf": "XLK",
           "sectorName": "Information Technology",
           "marketCap": null,
@@ -66,7 +66,7 @@
             "momentum": {
               "score": 9,
               "max": 39,
-              "detail": "+0.43%"
+              "detail": "+0.22%"
             },
             "analyst": {
               "score": 0,
@@ -81,10 +81,10 @@
           }
         },
         {
-          "sym": "INTU",
-          "name": "INTU",
-          "dp": 0.0073,
-          "c": 275.72,
+          "sym": "NOW",
+          "name": "NOW",
+          "dp": 0.7776,
+          "c": 81.65,
           "etf": "XLK",
           "sectorName": "Information Technology",
           "marketCap": null,
@@ -103,7 +103,44 @@
             "momentum": {
               "score": 9,
               "max": 39,
-              "detail": "+0.01%"
+              "detail": "+0.78%"
+            },
+            "analyst": {
+              "score": 0,
+              "max": 5,
+              "detail": "No data"
+            },
+            "target": {
+              "score": 0,
+              "max": 0,
+              "detail": "No data"
+            }
+          }
+        },
+        {
+          "sym": "CTSH",
+          "name": "CTSH",
+          "dp": 0.9177,
+          "c": 61.58,
+          "etf": "XLK",
+          "sectorName": "Information Technology",
+          "marketCap": null,
+          "score": 9,
+          "signals": {
+            "beatMag": {
+              "score": 0,
+              "max": 39,
+              "detail": "—"
+            },
+            "beatStreak": {
+              "score": 0,
+              "max": 17,
+              "detail": "0Q"
+            },
+            "momentum": {
+              "score": 9,
+              "max": 39,
+              "detail": "+0.92%"
             },
             "analyst": {
               "score": 0,
@@ -120,8 +157,8 @@
         {
           "sym": "TYL",
           "name": "TYL",
-          "dp": 0.3016,
-          "c": 415.77,
+          "dp": 0.2991,
+          "c": 415.76,
           "etf": "XLK",
           "sectorName": "Information Technology",
           "marketCap": null,
@@ -141,43 +178,6 @@
               "score": 9,
               "max": 39,
               "detail": "+0.30%"
-            },
-            "analyst": {
-              "score": 0,
-              "max": 5,
-              "detail": "No data"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
-          "sym": "CTSH",
-          "name": "CTSH",
-          "dp": 0.7866,
-          "c": 61.5,
-          "etf": "XLK",
-          "sectorName": "Information Technology",
-          "marketCap": null,
-          "score": 9,
-          "signals": {
-            "beatMag": {
-              "score": 0,
-              "max": 39,
-              "detail": "—"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 17,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 9,
-              "max": 39,
-              "detail": "+0.79%"
             },
             "analyst": {
               "score": 0,
@@ -226,16 +226,16 @@
     "XLY": {
       "name": "Consumer Discretionary",
       "scanned": 40,
-      "afterFilter": 4,
+      "afterFilter": 3,
       "top": [
         {
           "sym": "HAS",
           "name": "Hasbro, Inc",
-          "dp": 2.0115,
-          "c": 105.99,
+          "dp": 1.6458,
+          "c": 105.61,
           "etf": "XLY",
           "sectorName": "Consumer Discretionary",
-          "marketCap": 14877.184572,
+          "marketCap": 14531.723793,
           "score": 74,
           "signals": {
             "beatMag": {
@@ -251,7 +251,7 @@
             "momentum": {
               "score": 18,
               "max": 39,
-              "detail": "+2.01%"
+              "detail": "+1.65%"
             },
             "analyst": {
               "score": 11,
@@ -268,11 +268,11 @@
         {
           "sym": "KMX",
           "name": "Carmax Inc",
-          "dp": 0.3657,
-          "c": 57.63,
+          "dp": 0.0697,
+          "c": 57.46,
           "etf": "XLY",
           "sectorName": "Consumer Discretionary",
-          "marketCap": 8561.146029,
+          "marketCap": 8070.612224,
           "score": 59,
           "signals": {
             "beatMag": {
@@ -288,7 +288,7 @@
             "momentum": {
               "score": 9,
               "max": 39,
-              "detail": "+0.37%"
+              "detail": "+0.07%"
             },
             "analyst": {
               "score": 5,
@@ -303,50 +303,13 @@
           }
         },
         {
-          "sym": "GM",
-          "name": "General Motors Company",
-          "dp": 0.011,
-          "c": 90.64,
-          "etf": "XLY",
-          "sectorName": "Consumer Discretionary",
-          "marketCap": 76442.452432,
-          "score": 40,
-          "signals": {
-            "beatMag": {
-              "score": 20,
-              "max": 28,
-              "detail": "13.8%"
-            },
-            "beatStreak": {
-              "score": 0,
-              "max": 17,
-              "detail": "0Q"
-            },
-            "momentum": {
-              "score": 9,
-              "max": 39,
-              "detail": "+0.01%"
-            },
-            "analyst": {
-              "score": 11,
-              "max": 16,
-              "detail": "Buy"
-            },
-            "target": {
-              "score": 0,
-              "max": 0,
-              "detail": "No data"
-            }
-          }
-        },
-        {
           "sym": "EBAY",
           "name": "eBay Inc.",
-          "dp": 0.0944,
-          "c": 95.43,
+          "dp": 0.2412,
+          "c": 95.57,
           "etf": "XLY",
           "sectorName": "Consumer Discretionary",
-          "marketCap": 43399.540268,
+          "marketCap": 41854.258392,
           "score": 37,
           "signals": {
             "beatMag": {
@@ -362,7 +325,7 @@
             "momentum": {
               "score": 9,
               "max": 39,
-              "detail": "+0.09%"
+              "detail": "+0.24%"
             },
             "analyst": {
               "score": 5,
@@ -386,11 +349,11 @@
         {
           "sym": "FCX",
           "name": "Freeport-McMoRan Inc",
-          "dp": 13.1921,
-          "c": 56.63,
+          "dp": 12.5725,
+          "c": 56.32,
           "etf": "XLB",
           "sectorName": "Materials",
-          "marketCap": 72851.703162,
+          "marketCap": 71789.848087,
           "score": 93,
           "signals": {
             "beatMag": {
@@ -406,7 +369,7 @@
             "momentum": {
               "score": 44,
               "max": 44,
-              "detail": "+13.19%"
+              "detail": "+12.57%"
             },
             "analyst": {
               "score": 18,
@@ -423,11 +386,11 @@
         {
           "sym": "NEM",
           "name": "Newmont Corporation",
-          "dp": 1.4699,
-          "c": 106.31,
+          "dp": 1.1549,
+          "c": 105.98,
           "etf": "XLB",
           "sectorName": "Materials",
-          "marketCap": 110538.987506,
+          "marketCap": 108876.271984,
           "score": 69,
           "signals": {
             "beatMag": {
@@ -443,7 +406,7 @@
             "momentum": {
               "score": 20,
               "max": 44,
-              "detail": "+1.47%"
+              "detail": "+1.15%"
             },
             "analyst": {
               "score": 18,
@@ -460,11 +423,11 @@
         {
           "sym": "DOW",
           "name": "Dow Inc.",
-          "dp": 0.8394,
-          "c": 26.43,
+          "dp": 0.7249,
+          "c": 26.4,
           "etf": "XLB",
           "sectorName": "Materials",
-          "marketCap": 19486.902365,
+          "marketCap": 18972.945457,
           "score": 49,
           "signals": {
             "beatMag": {
@@ -480,7 +443,7 @@
             "momentum": {
               "score": 10,
               "max": 44,
-              "detail": "+0.84%"
+              "detail": "+0.72%"
             },
             "analyst": {
               "score": 8,
@@ -497,11 +460,11 @@
         {
           "sym": "FMC",
           "name": "FMC Corp",
-          "dp": 4.7468,
-          "c": 3.31,
+          "dp": 3.1646,
+          "c": 3.26,
           "etf": "XLB",
           "sectorName": "Materials",
-          "marketCap": 507.120417,
+          "marketCap": 491.564591,
           "score": 47,
           "signals": {
             "beatMag": {
@@ -517,7 +480,7 @@
             "momentum": {
               "score": 20,
               "max": 44,
-              "detail": "+4.75%"
+              "detail": "+3.16%"
             },
             "analyst": {
               "score": 8,
@@ -534,11 +497,11 @@
         {
           "sym": "ALB",
           "name": "Albemarle Corporation",
-          "dp": 1.9356,
-          "c": 81.1,
+          "dp": 1.9859,
+          "c": 81.14,
           "etf": "XLB",
           "sectorName": "Materials",
-          "marketCap": 9630.783894,
+          "marketCap": 9388.863342,
           "score": 46,
           "signals": {
             "beatMag": {
@@ -554,7 +517,7 @@
             "momentum": {
               "score": 20,
               "max": 44,
-              "detail": "+1.94%"
+              "detail": "+1.99%"
             },
             "analyst": {
               "score": 18,
